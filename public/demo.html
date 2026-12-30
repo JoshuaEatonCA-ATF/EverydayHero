@@ -1,23 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
 <head>
-<meta charset=utf-8>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/demo.css">
+<link rel="stylesheet" href="/assets/demo.css">
 <meta name="robots" content="noindex">
 <title>Everyday Hero · App tour</title>
+<link rel="canonical" href="https://www.everydayhero.help/demo.html">
 </head>
 <body>
+<noscript><p>Turn on JavaScript for the interactive preview or <a href="/accessibility.html#overview">read the tour in words</a>.</p></noscript>
+<div class="preview" hidden>
 <header>
 <div>
-<b>Everyday Hero</b>
+<a href="/" class="return">← Everyday Hero</a>
 <small>Fictional preview · No live services</small>
 </div>
 <aside>
 <select id="screen" aria-label="Choose screen">
 <option value="0" >Splash</option>
 <option value="1" >Sign-in</option>
-<option value="2">Feed</option>
+<option value="2" selected>Feed</option>
 <option value="3" >Ask</option>
 <option value="4" >Request thread</option>
 <option value="5" >Private chat</option>
@@ -26,14 +29,14 @@
 <option value="8">Profile</option>
 </select>
 <select id="mode" aria-label="Appearance">
-<option value="both">Compare both</option>
+
 <option value="day">Light</option>
 <option value="night" selected>Dark</option>
 </select>
 </aside>
 </header>
-<div class=tools>
-<button data-jump=".phead" aria-pressed=true>Account</button>
+<div class="tools">
+<button data-jump=".phead" aria-pressed="true">Account</button>
 <button data-jump=".contact">Emergency contact</button>
 <button data-jump=".request">Requests</button>
 <button data-jump=".privacy">Privacy &amp; sign out</button>
@@ -41,11 +44,12 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=splash role="img" aria-label="Everyday Hero. Dedicated to Hailey Alexander.">
+<h1 class="sr-only">Everyday Hero welcome</h1>
+<div class="splash" role="img" aria-label="Everyday Hero. Dedicated to Hailey Alexander.">
 </div>
-<div class=status style="color:white">9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status splash-status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -54,11 +58,12 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=splash role="img" aria-label="Everyday Hero. Dedicated to Hailey Alexander.">
+<h1 class="sr-only">Everyday Hero welcome</h1>
+<div class="splash" role="img" aria-label="Everyday Hero. Dedicated to Hailey Alexander.">
 </div>
-<div class=status style="color:white">9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status splash-status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -69,31 +74,31 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=sky>
+<div class="sky">
 </div>
-<div class=scroll>
-<div style="padding:12px 4px">
-<div class=brand>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="welcome-copy">
+<div class="brand">
 <div role="img" aria-label="Hands forming a heart" class="mark large">
 </div>
 <h1>Everyday Hero</h1>Ordinary people. Extraordinary kindness.</div>
-<small class=accent style="text-align:center;margin:4px 0 20px">Dedicated to Hailey Alexander</small>
-<div class=row>
-<span class="chip on" style="flex:1">Sign in</span>
-<span class=chip style="flex:1">Phone</span>
-<span class=chip style="flex:1">Pledge</span>
+<small class="accent dedication">Dedicated to Hailey Alexander</small>
+<div class="row">
+<span class="chip on fill">Sign in</span>
+<span class="chip fill">Phone</span>
+<span class="chip fill">Pledge</span>
 </div>
-<p style="margin-top:18px;font-size:16px;line-height:24px">Ask for a hand or offer one. Helping each other is always free.</p>
-<div class=card>
+<p class="pledge">Ask for a hand or offer one. Helping each other is always free.</p>
+<div class="card">
 <h2>Sign in with Google</h2>
 <small>Your account lets you return to your requests and conversations.</small>
-<button>Continue with Google</button>
+<button disabled title="Example only">Continue with Google</button>
 </div>
 </div>
 </div>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -102,31 +107,31 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=sky>
+<div class="sky">
 </div>
-<div class=scroll>
-<div style="padding:12px 4px">
-<div class=brand>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="welcome-copy">
+<div class="brand">
 <div role="img" aria-label="Hands forming a heart" class="mark large">
 </div>
 <h1>Everyday Hero</h1>Ordinary people. Extraordinary kindness.</div>
-<small class=accent style="text-align:center;margin:4px 0 20px">Dedicated to Hailey Alexander</small>
-<div class=row>
-<span class="chip on" style="flex:1">Sign in</span>
-<span class=chip style="flex:1">Phone</span>
-<span class=chip style="flex:1">Pledge</span>
+<small class="accent dedication">Dedicated to Hailey Alexander</small>
+<div class="row">
+<span class="chip on fill">Sign in</span>
+<span class="chip fill">Phone</span>
+<span class="chip fill">Pledge</span>
 </div>
-<p style="margin-top:18px;font-size:16px;line-height:24px">Ask for a hand or offer one. Helping each other is always free.</p>
-<div class=card>
+<p class="pledge">Ask for a hand or offer one. Helping each other is always free.</p>
+<div class="card">
 <h2>Sign in with Google</h2>
 <small>Your account lets you return to your requests and conversations.</small>
-<button>Continue with Google</button>
+<button disabled title="Example only">Continue with Google</button>
 </div>
 </div>
 </div>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -137,88 +142,89 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=sky>
+<div class="sky">
 </div>
-<div class=scroll>
-<div class=brand>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="brand">
 <div role="img" aria-label="Hands forming a heart" class="mark ">
 </div>
 <h1>Everyday Hero</h1>Ordinary people. Extraordinary kindness.</div>
 <div class="action gold">
 <div>
-<h2>I Need a Hero</h2>Ask your community for help</div>
+<h2>I need a hero</h2>Ask your community for help</div>
 <strong>›</strong>
 </div>
-<div class=action>
+<div class="action">
 <div>
-<h2>I Can Be a Hero</h2>Browse open requests</div>
+<h2>I can be a hero</h2>Browse open requests</div>
 <strong>›</strong>
 </div>
-<h2 style="margin-top:48px">In your community</h2>
-<div class=bar>
+<h2 class="feed-heading">In your community</h2>
+<div class="bar">
 <b>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg>Local Help</b>
 <span>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 12h18M12 3q-9 9 0 18q9-9 0-18 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>Peer Support</span>
 </div>
-<small>Practical, neighbor-to-neighbor aid nearby</small>
-<div class=chips>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<small>Practical, neighbour-to-neighbour aid nearby</small>
+<div class="chips" role="group" aria-label="Sample options">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg>
 <div class="chip sage">Any distance</div>
-<div class="chip ">Within 5 km</div>
-<div class="chip ">Within 15 km</div>
-<div class="chip ">Within 50 km</div>
+<div class="chip">5 km</div>
+<div class="chip">15 km</div>
+<div class="chip">50 km</div>
 </div>
-<div class=chips>
+<div class="chips" role="group" aria-label="Sample options">
 <div class="chip on">All</div>
-<div class="chip ">Roadside</div>
-<div class="chip ">Hospital / Grief Companionship</div>
-<div class="chip ">Neighborhood Aid</div>
+<div class="chip">Roadside</div>
+<div class="chip">Hospital visits</div>
+<div class="chip">Companionship</div>
+<div class="chip">Neighbourhood aid</div>
 </div>
-<div class=card>
-<div class=row>
-<span class=tag>Roadside</span>
+<div class="card">
+<div class="row">
+<span class="tag">Roadside</span>
 <small>18 min ago</small>
 </div>
 <h2>Sam</h2>
 <small>
-<svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg> 2.4 km away · Eastside</small>
 <h2>Flat tire &amp; rusted lug nut near Cedar Park</h2>
 <p>Just need a breaker bar and an extra pair of hands for 15 minutes.</p>
 </div>
 </div>
-<nav>
-<div class="active">
+<nav aria-label="App preview">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -229,7 +235,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -238,88 +244,89 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=sky>
+<div class="sky">
 </div>
-<div class=scroll>
-<div class=brand>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="brand">
 <div role="img" aria-label="Hands forming a heart" class="mark ">
 </div>
 <h1>Everyday Hero</h1>Ordinary people. Extraordinary kindness.</div>
 <div class="action gold">
 <div>
-<h2>I Need a Hero</h2>Ask your community for help</div>
+<h2>I need a hero</h2>Ask your community for help</div>
 <strong>›</strong>
 </div>
-<div class=action>
+<div class="action">
 <div>
-<h2>I Can Be a Hero</h2>Browse open requests</div>
+<h2>I can be a hero</h2>Browse open requests</div>
 <strong>›</strong>
 </div>
-<h2 style="margin-top:48px">In your community</h2>
-<div class=bar>
+<h2 class="feed-heading">In your community</h2>
+<div class="bar">
 <b>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg>Local Help</b>
 <span>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 12h18M12 3q-9 9 0 18q9-9 0-18 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>Peer Support</span>
 </div>
-<small>Practical, neighbor-to-neighbor aid nearby</small>
-<div class=chips>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<small>Practical, neighbour-to-neighbour aid nearby</small>
+<div class="chips" role="group" aria-label="Sample options">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg>
 <div class="chip sage">Any distance</div>
-<div class="chip ">Within 5 km</div>
-<div class="chip ">Within 15 km</div>
-<div class="chip ">Within 50 km</div>
+<div class="chip">5 km</div>
+<div class="chip">15 km</div>
+<div class="chip">50 km</div>
 </div>
-<div class=chips>
+<div class="chips" role="group" aria-label="Sample options">
 <div class="chip on">All</div>
-<div class="chip ">Roadside</div>
-<div class="chip ">Hospital / Grief Companionship</div>
-<div class="chip ">Neighborhood Aid</div>
+<div class="chip">Roadside</div>
+<div class="chip">Hospital visits</div>
+<div class="chip">Companionship</div>
+<div class="chip">Neighbourhood aid</div>
 </div>
-<div class=card>
-<div class=row>
-<span class=tag>Roadside</span>
+<div class="card">
+<div class="row">
+<span class="tag">Roadside</span>
 <small>18 min ago</small>
 </div>
 <h2>Sam</h2>
 <small>
-<svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg> 2.4 km away · Eastside</small>
 <h2>Flat tire &amp; rusted lug nut near Cedar Park</h2>
 <p>Just need a breaker bar and an extra pair of hands for 15 minutes.</p>
 </div>
 </div>
-<nav>
-<div class="active">
+<nav aria-label="App preview">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -330,7 +337,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -341,60 +348,61 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=scroll>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
 <h1>Ask for Support</h1>
 <p>Always free, non-transactional, and closed quietly once resolved.</p>
-<h2 class=gap>Where should this request go?</h2>
-<div class=bar>
+<h2 class="gap">Where should this request go?</h2>
+<div class="bar">
 <b>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg>Local Help</b>
 <span>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 12h18M12 3q-9 9 0 18q9-9 0-18 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>Peer Support</span>
 </div>
-<h2 class=gap>Choose a category</h2>
-<div class=chips>
+<h2 class="gap">Choose a category</h2>
+<div class="chips" role="group" aria-label="Sample options">
 <div class="chip on">Roadside</div>
-<div class="chip ">Hospital / Grief Companionship</div>
-<div class="chip ">Neighborhood Aid</div>
+<div class="chip">Hospital visits</div>
+<div class="chip">Companionship</div>
+<div class="chip">Neighbourhood aid</div>
 </div>
-<div class=field>General neighborhood or cross-street</div>
-<small style="margin:6px 14px">For your privacy, share a general area only—never your exact address.</small>
-<div class=field>Short headline</div>
-<div class=field style="height:135px">How can the community support you?</div>
-<div class=card>
+<div class="field">General neighbourhood or cross-street</div>
+<small class="hint">For your privacy, share a general area only—never your exact address.</small>
+<div class="field">Short headline</div>
+<div class="field message-field">How can the community support you?</div>
+<div class="card">
 <h2>Optional photo attachment</h2>
-<small>Add a helpful photo (e.g., a flat tire or loose porch post). Avoid showing license plates or house numbers.</small>
-<button>Attach Photo from Device</button>
+<small>Add a helpful photo (e.g., a flat tire or loose porch post). Avoid showing licence plates or house numbers.</small>
+<button disabled title="Example only">Attach Photo from Device</button>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -405,7 +413,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -414,60 +422,61 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=scroll>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
 <h1>Ask for Support</h1>
 <p>Always free, non-transactional, and closed quietly once resolved.</p>
-<h2 class=gap>Where should this request go?</h2>
-<div class=bar>
+<h2 class="gap">Where should this request go?</h2>
+<div class="bar">
 <b>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg>Local Help</b>
 <span>
-<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 12h18M12 3q-9 9 0 18q9-9 0-18 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>Peer Support</span>
 </div>
-<h2 class=gap>Choose a category</h2>
-<div class=chips>
+<h2 class="gap">Choose a category</h2>
+<div class="chips" role="group" aria-label="Sample options">
 <div class="chip on">Roadside</div>
-<div class="chip ">Hospital / Grief Companionship</div>
-<div class="chip ">Neighborhood Aid</div>
+<div class="chip">Hospital visits</div>
+<div class="chip">Companionship</div>
+<div class="chip">Neighbourhood aid</div>
 </div>
-<div class=field>General neighborhood or cross-street</div>
-<small style="margin:6px 14px">For your privacy, share a general area only—never your exact address.</small>
-<div class=field>Short headline</div>
-<div class=field style="height:135px">How can the community support you?</div>
-<div class=card>
+<div class="field">General neighbourhood or cross-street</div>
+<small class="hint">For your privacy, share a general area only—never your exact address.</small>
+<div class="field">Short headline</div>
+<div class="field message-field">How can the community support you?</div>
+<div class="card">
 <h2>Optional photo attachment</h2>
-<small>Add a helpful photo (e.g., a flat tire or loose porch post). Avoid showing license plates or house numbers.</small>
-<button>Attach Photo from Device</button>
+<small>Add a helpful photo (e.g., a flat tire or loose porch post). Avoid showing licence plates or house numbers.</small>
+<button disabled title="Example only">Attach Photo from Device</button>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -478,7 +487,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -489,37 +498,37 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=scroll>
-<h2>←　 Skill-Stacking Thread</h2>
-<div class=card>
-<div class=row>
-<span class=tag>Roadside</span>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<h1 class="conversation"><button data-go="2" aria-label="Back to community feed">←</button> Request thread</h1>
+<div class="card">
+<div class="row">
+<span class="tag">Roadside</span>
 <small>18 min ago</small>
 </div>
 <h2>Sam</h2>
 <small>
-<svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg> 2.4 km away · Eastside</small>
 <h2>Flat tire &amp; rusted lug nut near Cedar Park</h2>
 <p>Just need a breaker bar and an extra pair of hands for 15 minutes.</p>
 </div>
-<div class=card>
+<div class="card">
 <h2>Meeting in person for this request?</h2>
 <p>This sample timer cannot alert anyone. Calls and texts need a connection. Make a separate plan with someone you trust.</p>
-<button>Start Safety Check-In Timer</button>
+<button data-go="6">Preview safety check-in</button>
 </div>
-<h2 class=gap>Collaborative Skill-Stacking (1)</h2>
-<div class=card>
-<span class=tag>Tools</span>
+<h2 class="gap">Offers of help (1)</h2>
+<div class="card">
+<span class="tag">Tools</span>
 <h2>Jordan</h2>
 <p>I have a breaker bar. I can meet you by the park entrance in about ten minutes.</p>
 </div>
-<div class=field style="margin-top:68px">Offer your skill or support…</div>
+<div class="field reply-field">Offer your skill or support…</div>
 </div>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -528,37 +537,37 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=scroll>
-<h2>←　 Skill-Stacking Thread</h2>
-<div class=card>
-<div class=row>
-<span class=tag>Roadside</span>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<h1 class="conversation"><button data-go="2" aria-label="Back to community feed">←</button> Request thread</h1>
+<div class="card">
+<div class="row">
+<span class="tag">Roadside</span>
 <small>18 min ago</small>
 </div>
 <h2>Sam</h2>
 <small>
-<svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 22Q-3 6 12 3Q27 6 12 22M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
 </svg> 2.4 km away · Eastside</small>
 <h2>Flat tire &amp; rusted lug nut near Cedar Park</h2>
 <p>Just need a breaker bar and an extra pair of hands for 15 minutes.</p>
 </div>
-<div class=card>
+<div class="card">
 <h2>Meeting in person for this request?</h2>
 <p>This sample timer cannot alert anyone. Calls and texts need a connection. Make a separate plan with someone you trust.</p>
-<button>Start Safety Check-In Timer</button>
+<button data-go="6">Preview safety check-in</button>
 </div>
-<h2 class=gap>Collaborative Skill-Stacking (1)</h2>
-<div class=card>
-<span class=tag>Tools</span>
+<h2 class="gap">Offers of help (1)</h2>
+<div class="card">
+<span class="tag">Tools</span>
 <h2>Jordan</h2>
 <p>I have a breaker bar. I can meet you by the park entrance in about ten minutes.</p>
 </div>
-<div class=field style="margin-top:68px">Offer your skill or support…</div>
+<div class="field reply-field">Offer your skill or support…</div>
 </div>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -569,29 +578,28 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=scroll>
-<div class=row>
-<div>←　 <b>Jordan</b>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="row">
+<h1 class="conversation"><button data-go="4" aria-label="Back to request thread">←</button> Jordan</h1>
+<b class="report-label">End / Report</b>
 </div>
-<b style="color:var(--SubtleWarmCoral)">End / Report</b>
-</div>
-<small style="margin-left:36px">Flat tire &amp; rusted lug nut near Cedar Park</small>
-<div class=strip>Private 1-on-1 chat limited strictly to the two participants. Meet in well-lit public landmarks and start a Safety Check-In before meeting in person.</div>
-<div class=bubble>
-<b class=accent>Jordan</b>
+<small class="chat-topic">Flat tire &amp; rusted lug nut near Cedar Park</small>
+<div class="strip">Private chat example between two neighbours. Meet in a busy public place and arrange a check-in with someone you trust.</div>
+<div class="bubble">
+<b class="accent">Jordan</b>
 <br>I have the tools. Does the park entrance work for you?</div>
 <div class="bubble mine">Yes, thanks! I’ll be beside the visitor centre.</div>
-<div class=bubble>
-<b class=accent>Jordan</b>
+<div class="bubble">
+<b class="accent">Jordan</b>
 <br>Great, see you in ten minutes.</div>
-<div class=row style="position:absolute;bottom:44px;width:372px">
-<div class=field style="width:300px;margin:0">Write a private message…</div>
-<button style="font-size:20px">➤</button>
+<div class="row composer">
+<div class="field message-text">Write a private message…</div>
+<button disabled title="Example only" class="send">➤</button>
 </div>
 </div>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -600,29 +608,28 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=scroll>
-<div class=row>
-<div>←　 <b>Jordan</b>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="row">
+<h1 class="conversation"><button data-go="4" aria-label="Back to request thread">←</button> Jordan</h1>
+<b class="report-label">End / Report</b>
 </div>
-<b style="color:var(--SubtleWarmCoral)">End / Report</b>
-</div>
-<small style="margin-left:36px">Flat tire &amp; rusted lug nut near Cedar Park</small>
-<div class=strip>Private 1-on-1 chat limited strictly to the two participants. Meet in well-lit public landmarks and start a Safety Check-In before meeting in person.</div>
-<div class=bubble>
-<b class=accent>Jordan</b>
+<small class="chat-topic">Flat tire &amp; rusted lug nut near Cedar Park</small>
+<div class="strip">Private chat example between two neighbours. Meet in a busy public place and arrange a check-in with someone you trust.</div>
+<div class="bubble">
+<b class="accent">Jordan</b>
 <br>I have the tools. Does the park entrance work for you?</div>
 <div class="bubble mine">Yes, thanks! I’ll be beside the visitor centre.</div>
-<div class=bubble>
-<b class=accent>Jordan</b>
+<div class="bubble">
+<b class="accent">Jordan</b>
 <br>Great, see you in ten minutes.</div>
-<div class=row style="position:absolute;bottom:44px;width:372px">
-<div class=field style="width:300px;margin:0">Write a private message…</div>
-<button style="font-size:20px">➤</button>
+<div class="row composer">
+<div class="field message-text">Write a private message…</div>
+<button disabled title="Example only" class="send">➤</button>
 </div>
 </div>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -633,54 +640,54 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=scroll>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
 <h1>Safety Check-In</h1>
-<p>Set a private countdown before meeting a neighbor in person. This is a sample timer. No alert will be sent.</p>
-<div class=card>
+<p>Set a private countdown before meeting a neighbour in person. This is a sample timer. No alert will be sent.</p>
+<div class="card">
 <h2>Trusted Emergency Contact</h2>
 <p>This example shows where a trusted contact would appear. Calls and texts require a connection.</p>
-<div class=field>Contact name</div>
-<div class=field>Contact phone number</div>
-<button>Save Emergency Contact</button>
+<div class="field">Contact name</div>
+<div class="field">Contact phone number</div>
+<button disabled title="Example only">Save Emergency Contact</button>
 </div>
-<div class=card>
+<div class="card">
 <h2>Start a Safety Check-In Timer</h2>
-<div class=field>Meetup context (included in emergency SMS)</div>
-<b style="display:block">Check-in duration</b>
-<div class=chips>
-<div class="chip on">1 min (Test)</div>
-<div class="chip ">30 min</div>
-<div class="chip ">60 min</div>
-<div class="chip ">90 min</div>
+<div class="field">Sample meeting details for a text message</div>
+<b class="block">Check-in duration</b>
+<div class="chips" role="group" aria-label="Sample options">
+<div class="chip">1 min (Test)</div>
+<div class="chip on">30 min</div>
+<div class="chip">60 min</div>
+<div class="chip">90 min</div>
 </div>
-<small>No countdown runs in this preview.</small>
-<button>Start 30-Minute Check-In</button>
+<small>30 minutes selected. No timer runs here.</small>
+<button disabled title="Example only">Start 30-Minute Check-In</button>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -691,7 +698,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -700,54 +707,54 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=scroll>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
 <h1>Safety Check-In</h1>
-<p>Set a private countdown before meeting a neighbor in person. This is a sample timer. No alert will be sent.</p>
-<div class=card>
+<p>Set a private countdown before meeting a neighbour in person. This is a sample timer. No alert will be sent.</p>
+<div class="card">
 <h2>Trusted Emergency Contact</h2>
 <p>This example shows where a trusted contact would appear. Calls and texts require a connection.</p>
-<div class=field>Contact name</div>
-<div class=field>Contact phone number</div>
-<button>Save Emergency Contact</button>
+<div class="field">Contact name</div>
+<div class="field">Contact phone number</div>
+<button disabled title="Example only">Save Emergency Contact</button>
 </div>
-<div class=card>
+<div class="card">
 <h2>Start a Safety Check-In Timer</h2>
-<div class=field>Meetup context (included in emergency SMS)</div>
-<b style="display:block">Check-in duration</b>
-<div class=chips>
-<div class="chip on">1 min (Test)</div>
-<div class="chip ">30 min</div>
-<div class="chip ">60 min</div>
-<div class="chip ">90 min</div>
+<div class="field">Sample meeting details for a text message</div>
+<b class="block">Check-in duration</b>
+<div class="chips" role="group" aria-label="Sample options">
+<div class="chip">1 min (Test)</div>
+<div class="chip on">30 min</div>
+<div class="chip">60 min</div>
+<div class="chip">90 min</div>
 </div>
-<small>No countdown runs in this preview.</small>
-<button>Start 30-Minute Check-In</button>
+<small>30 minutes selected. No timer runs here.</small>
+<button disabled title="Example only">Start 30-Minute Check-In</button>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -758,7 +765,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -769,54 +776,54 @@
 <main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="day">
-<div class=scroll>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
 <h1>Community &amp; Support Directory</h1>
-<p>Factual local care, neighborhood mission sponsors, and free public resources.</p>
-<div class=strip>
-<small>Zero behavioral tracking · Zero invasive ads · Plain factual hours &amp; contact info only.</small>
+<p>Fictional listings for the app tour.</p>
+<div class="strip">
+<small>These sample numbers and addresses are not real services.</small>
 </div>
 <h2 class="accent gap">Example community resources</h2>
-<div class=card>
-<h2>Harborview Counseling Collective</h2>
-<p>Licensed Therapists · Grief, Trauma &amp; Sliding-Scale Care</p>
-<small>412 Harbor St, Suite 204</small>
+<div class="card">
+<h2>Harbourview Counselling Collective</h2>
+<p>Licensed therapists · Grief, Trauma &amp; Sliding-Scale Care</p>
+<small>412 Harbour St, Suite 204</small>
 <small>Mon–Fri 8:00 AM – 7:00 PM · Sat 9:00 AM – 2:00 PM</small>
 <p>Offers dedicated low-barrier intake slots and evening telehealth appointments.</p>
-<button>Call 555-0142</button>
+<button disabled title="Example only">Call 555-0142</button>
 </div>
-<div class=card>
-<h2>Northside Community Health Center</h2>
+<div class="card">
+<h2>Northside Community Health Centre</h2>
 <p>Primary Care Clinic &amp; Walk-In Nursing</p>
 <small>880 Cedar Ave</small>
 <small>Daily 8:00 AM – 8:00 PM</small>
 <p>Walk-in triage, prescription assistance navigation, and multilingual staff.</p>
-<button>Call 555-0188</button>
+<button disabled title="Example only">Call 555-0188</button>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -827,7 +834,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -836,54 +843,54 @@
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="night">
-<div class=scroll>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
 <h1>Community &amp; Support Directory</h1>
-<p>Factual local care, neighborhood mission sponsors, and free public resources.</p>
-<div class=strip>
-<small>Zero behavioral tracking · Zero invasive ads · Plain factual hours &amp; contact info only.</small>
+<p>Fictional listings for the app tour.</p>
+<div class="strip">
+<small>These sample numbers and addresses are not real services.</small>
 </div>
 <h2 class="accent gap">Example community resources</h2>
-<div class=card>
-<h2>Harborview Counseling Collective</h2>
-<p>Licensed Therapists · Grief, Trauma &amp; Sliding-Scale Care</p>
-<small>412 Harbor St, Suite 204</small>
+<div class="card">
+<h2>Harbourview Counselling Collective</h2>
+<p>Licensed therapists · Grief, Trauma &amp; Sliding-Scale Care</p>
+<small>412 Harbour St, Suite 204</small>
 <small>Mon–Fri 8:00 AM – 7:00 PM · Sat 9:00 AM – 2:00 PM</small>
 <p>Offers dedicated low-barrier intake slots and evening telehealth appointments.</p>
-<button>Call 555-0142</button>
+<button disabled title="Example only">Call 555-0142</button>
 </div>
-<div class=card>
-<h2>Northside Community Health Center</h2>
+<div class="card">
+<h2>Northside Community Health Centre</h2>
 <p>Primary Care Clinic &amp; Walk-In Nursing</p>
 <small>880 Cedar Ave</small>
 <small>Daily 8:00 AM – 8:00 PM</small>
 <p>Walk-in triage, prescription assistance navigation, and multilingual staff.</p>
-<button>Call 555-0188</button>
+<button disabled title="Example only">Call 555-0188</button>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
@@ -894,7 +901,7 @@
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
 </div>
@@ -902,40 +909,29 @@
 </div>
 </article>
 </main>
-<main>
+<main hidden>
 <article>
 <h3>Light appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="prof day">
-<div class=sky>
+<div class="sky">
 </div>
-<div class=scroll tabindex="0">
-<div class=phead>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="phead">
 <div class="mark compact">
 </div>
 <h1>Your Profile</h1>Manage your account, requests, and safety settings.</div>
-<div class=card>
+<div class="card">
 <div class="row identity">
-<div class=avatar>S</div>
-<div class=id>
-<div class=big data-value>Sam Rivera</div>
+<div class="avatar">S</div>
+<div class="id">
+<div class="big">Sam Rivera</div>
 <small>sam@example.com</small>
 </div>
-<button disabled class=plain data-act=edit aria-label="Edit display name">
-<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
-<path d="M4 16L17 3l4 4L8 20l-5 1zM14 6l4 4"/>
-</svg>
-</button>
+
 </div>
-<div class="edit" hidden>
-<label>Display name<input disabled maxlength=32 autocomplete=off value="Sam Rivera">
-</label>
-<div class=row>
-<button class=plain data-act=cancel>Cancel</button>
-<button data-act=save>Save Name</button>
-</div>
-</div>
-<div class=pills>
+
+<div class="pills">
 <span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a8 6 0 0 1 16 0v2Z"/>
@@ -943,7 +939,7 @@
 <span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 12l3 3 5-6"/>
-</svg>Phone Verified</span>
+</svg>Sample verification</span>
 <span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M12 2L4 5v6q1 8 8 11 8-3 8-11V5Z M8 11l3 3 5-6"/>
@@ -954,66 +950,57 @@
 </svg>Sample account</span>
 </div>
 </div>
-<div class=card>
+<div class="card">
 <h2>
-<span style="color:var(--g)">
+<span class="positive">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M6 2h12v20H6ZM10 19h4"/>
 </svg>
 </span>Phone Verification</h2>
 <div>Verified phone: +1 (555) 019-2834</div>
-<small>Your number is never shared publicly and helps keep local help threads safe.</small>
+<small>Fictional number for this preview.</small>
 </div>
 <div class="card contact">
-<div class=row>
+<div class="row">
 <h2>
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M6 2h12v20H6ZM10 19h4"/>
 </svg>Trusted Emergency Contact</h2>
-<button disabled class=plain data-act=edit>Edit</button>
+
 </div>
-<div class=contactinfo>
-<b data-value>Jordan Rivera</b>
-<div data-value>(555) 014-8820</div>
-<small style="margin-top:10px">Example contact only. This preview cannot call or text anyone.</small>
+<div class="contactinfo">
+<b>Jordan Rivera</b>
+<div>(555) 014-8820</div>
+<small class="detail">Example contact only. This preview cannot call or text anyone.</small>
 </div>
-<div class="edit" hidden>
-<label>Trusted person's name<input disabled maxlength=32 autocomplete=off value="Jordan Rivera">
-</label>
-<label>Emergency phone number<input disabled maxlength=22 value="(555) 014-8820">
-</label>
-<div class=row>
-<button class=plain data-act=cancel>Cancel</button>
-<button data-act=save>Save Contact</button>
-</div>
-</div>
-<button class=outline data-act=safety>
+
+<button class="outline" data-act="safety">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M12 2L4 5v6q1 8 8 11 8-3 8-11V5Z M8 11l3 3 5-6"/>
 </svg> Example check-in: Cedar Park flat tire meetup</button>
 </div>
-<div class=big>Your Requests</div>
-<small style="margin:4px 0 16px">Private to you. Everyday Hero never scores, ranks, or publishes thank-you feeds.</small>
-<div class="card request" data-act="thread" tabindex="0" role="button" >
-<div class=row>
-<span class=tag>Roadside</span>
+<div class="big">Your Requests</div>
+<small class="description">Private to you. Everyday Hero never scores, ranks, or publishes thank-you feeds.</small>
+<div class="card request" data-act="thread" tabindex="0" role="button">
+<div class="row">
+<span class="tag">Roadside</span>
 <small>18 min ago</small>
 </div>
 <h2>Flat tire &amp; rusted lug nut near Cedar Park</h2>
-<div class=row>
+<div class="row">
 <small>
 <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 3h18v14H9l-6 4Z"/>
-</svg>　0 replies · 2.4 km away · Eastside</small>
-<span class=accent>
+</svg> 1 reply · 2.4 km away · Eastside</small>
+<span class="accent">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 12h18m-7-7 7 7-7 7"/>
 </svg>
 </span>
 </div>
 </div>
-<button class=history aria-expanded=false data-act=history>
-<span style="color:var(--g)">
+<button class="history" aria-expanded="false" data-act="history">
+<span class="positive">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 12l3 3 5-6"/>
 </svg>
@@ -1021,18 +1008,18 @@
 <path d="M6 9l6 6 6-6"/>
 </svg>
 </button>
-<div class="card request" data-act="thread" tabindex="0" role="button" hidden>
-<div class=row>
-<span class=tag>Burnout</span>
+<div class="card request" hidden>
+<div class="row">
+<span class="tag">Burnout</span>
 <small>Resolved quietly</small>
 </div>
 <h2>Late-night caregiver burnout check-in</h2>
-<div class=row>
+<div class="row">
 <small>
 <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 3h18v14H9l-6 4Z"/>
-</svg>　0 replies · Borderless · Global</small>
-<span class=accent>
+</svg> 0 replies · Borderless · Global</small>
+<span class="accent">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 12h18m-7-7 7 7-7 7"/>
 </svg>
@@ -1045,103 +1032,82 @@
 <path d="M12 2L4 5v6q1 8 8 11 8-3 8-11V5Z M8 11l3 3 5-6"/>
 </svg>Privacy &amp; Quiet Kindness</h2>
 <ul>
-<li>No exact home addresses are ever stored in your account.</li>
+<li>Keep your exact address private.</li>
 <li>No hero scores, public leaderboards, or clout metrics.</li>
-<li>Zero behavioral tracking — your emergency contact stays strictly on your phone.</li>
+<li>This preview cannot save a real contact.</li>
 </ul>
 </div>
-<button class=outline data-act=out>
+<button disabled title="Example only" class="outline">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M10 3H3v18h7M8 12h13m-5-5 5 5-5 5"/>
 </svg>Sign Out</button>
-<div class=foot>
+<div class="foot">
 <div class="mark compact">
 </div>
 <small>Dedicated to Hailey Alexander</small>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div >
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a8 6 0 0 1 16 0v2Z"/>
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
-</div>
-<div class=shade hidden>
-<div class=card role=dialog aria-label="Sign out">
-<div class=big>Sign out of Everyday Hero?</div>
-<p>You can sign back in anytime. Your local Safety Check-In history stays safely on this device.</p>
-<div class=row>
-<button class=plain data-act=stay>Stay Signed In</button>
-<button class=danger data-act=confirm>Sign Out</button>
-</div>
-</div>
 </div>
 </section>
 </div>
 </article>
 <article>
 <h3>Dark appearance</h3>
-<div class=wrap>
+<div class="wrap">
 <section class="prof night">
-<div class=sky>
+<div class="sky">
 </div>
-<div class=scroll tabindex="0">
-<div class=phead>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable preview">
+<div class="phead">
 <div class="mark compact">
 </div>
 <h1>Your Profile</h1>Manage your account, requests, and safety settings.</div>
-<div class=card>
+<div class="card">
 <div class="row identity">
-<div class=avatar>S</div>
-<div class=id>
-<div class=big data-value>Sam Rivera</div>
+<div class="avatar">S</div>
+<div class="id">
+<div class="big">Sam Rivera</div>
 <small>sam@example.com</small>
 </div>
-<button disabled class=plain data-act=edit aria-label="Edit display name">
-<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
-<path d="M4 16L17 3l4 4L8 20l-5 1zM14 6l4 4"/>
-</svg>
-</button>
+
 </div>
-<div class="edit" hidden>
-<label>Display name<input disabled maxlength=32 autocomplete=off value="Sam Rivera">
-</label>
-<div class=row>
-<button class=plain data-act=cancel>Cancel</button>
-<button data-act=save>Save Name</button>
-</div>
-</div>
-<div class=pills>
+
+<div class="pills">
 <span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a8 6 0 0 1 16 0v2Z"/>
@@ -1149,7 +1115,7 @@
 <span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 12l3 3 5-6"/>
-</svg>Phone Verified</span>
+</svg>Sample verification</span>
 <span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M12 2L4 5v6q1 8 8 11 8-3 8-11V5Z M8 11l3 3 5-6"/>
@@ -1160,66 +1126,57 @@
 </svg>Sample account</span>
 </div>
 </div>
-<div class=card>
+<div class="card">
 <h2>
-<span style="color:var(--g)">
+<span class="positive">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M6 2h12v20H6ZM10 19h4"/>
 </svg>
 </span>Phone Verification</h2>
 <div>Verified phone: +1 (555) 019-2834</div>
-<small>Your number is never shared publicly and helps keep local help threads safe.</small>
+<small>Fictional number for this preview.</small>
 </div>
 <div class="card contact">
-<div class=row>
+<div class="row">
 <h2>
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M6 2h12v20H6ZM10 19h4"/>
 </svg>Trusted Emergency Contact</h2>
-<button disabled class=plain data-act=edit>Edit</button>
+
 </div>
-<div class=contactinfo>
-<b data-value>Jordan Rivera</b>
-<div data-value>(555) 014-8820</div>
-<small style="margin-top:10px">Example contact only. This preview cannot call or text anyone.</small>
+<div class="contactinfo">
+<b>Jordan Rivera</b>
+<div>(555) 014-8820</div>
+<small class="detail">Example contact only. This preview cannot call or text anyone.</small>
 </div>
-<div class="edit" hidden>
-<label>Trusted person's name<input disabled maxlength=32 autocomplete=off value="Jordan Rivera">
-</label>
-<label>Emergency phone number<input disabled maxlength=22 value="(555) 014-8820">
-</label>
-<div class=row>
-<button class=plain data-act=cancel>Cancel</button>
-<button data-act=save>Save Contact</button>
-</div>
-</div>
-<button class=outline data-act=safety>
+
+<button class="outline" data-act="safety">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M12 2L4 5v6q1 8 8 11 8-3 8-11V5Z M8 11l3 3 5-6"/>
 </svg> Example check-in: Cedar Park flat tire meetup</button>
 </div>
-<div class=big>Your Requests</div>
-<small style="margin:4px 0 16px">Private to you. Everyday Hero never scores, ranks, or publishes thank-you feeds.</small>
-<div class="card request" data-act="thread" tabindex="0" role="button" >
-<div class=row>
-<span class=tag>Roadside</span>
+<div class="big">Your Requests</div>
+<small class="description">Private to you. Everyday Hero never scores, ranks, or publishes thank-you feeds.</small>
+<div class="card request" data-act="thread" tabindex="0" role="button">
+<div class="row">
+<span class="tag">Roadside</span>
 <small>18 min ago</small>
 </div>
 <h2>Flat tire &amp; rusted lug nut near Cedar Park</h2>
-<div class=row>
+<div class="row">
 <small>
 <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 3h18v14H9l-6 4Z"/>
-</svg>　0 replies · 2.4 km away · Eastside</small>
-<span class=accent>
+</svg> 1 reply · 2.4 km away · Eastside</small>
+<span class="accent">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 12h18m-7-7 7 7-7 7"/>
 </svg>
 </span>
 </div>
 </div>
-<button class=history aria-expanded=false data-act=history>
-<span style="color:var(--g)">
+<button class="history" aria-expanded="false" data-act="history">
+<span class="positive">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 12l3 3 5-6"/>
 </svg>
@@ -1227,18 +1184,18 @@
 <path d="M6 9l6 6 6-6"/>
 </svg>
 </button>
-<div class="card request" data-act="thread" tabindex="0" role="button" hidden>
-<div class=row>
-<span class=tag>Burnout</span>
+<div class="card request" hidden>
+<div class="row">
+<span class="tag">Burnout</span>
 <small>Resolved quietly</small>
 </div>
 <h2>Late-night caregiver burnout check-in</h2>
-<div class=row>
+<div class="row">
 <small>
 <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 3h18v14H9l-6 4Z"/>
-</svg>　0 replies · Borderless · Global</small>
-<span class=accent>
+</svg> 0 replies · Borderless · Global</small>
+<span class="accent">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M3 12h18m-7-7 7 7-7 7"/>
 </svg>
@@ -1251,66 +1208,56 @@
 <path d="M12 2L4 5v6q1 8 8 11 8-3 8-11V5Z M8 11l3 3 5-6"/>
 </svg>Privacy &amp; Quiet Kindness</h2>
 <ul>
-<li>No exact home addresses are ever stored in your account.</li>
+<li>Keep your exact address private.</li>
 <li>No hero scores, public leaderboards, or clout metrics.</li>
-<li>Zero behavioral tracking — your emergency contact stays strictly on your phone.</li>
+<li>This preview cannot save a real contact.</li>
 </ul>
 </div>
-<button class=outline data-act=out>
+<button disabled title="Example only" class="outline">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M10 3H3v18h7M8 12h13m-5-5 5 5-5 5"/>
 </svg>Sign Out</button>
-<div class=foot>
+<div class="foot">
 <div class="mark compact">
 </div>
 <small>Dedicated to Hailey Alexander</small>
 </div>
 </div>
-<nav>
+<nav aria-label="App preview">
 <div >
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M3 13h4l6 3h5q2 1 0 3h-6l-5-1H3z M9 9Q4 3 10 3Q12 3 13 5Q17 0 19 5Q20 8 13 12Z"/>
 </svg>
 </i>Feed</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 4v16M4 12h16 M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0"/>
 </svg>
 </i>Ask</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M12 2L4 5v6q1 8 8 11q7-3 8-11V5Z M9 12l2 2 4-5"/>
 </svg>
 </i>Safety</div>
 <div class="">
 <i>
-<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M2 9l10-6 10 6H2 M5 12v6m7-6v6m7-6v6M2 21h20"/>
 </svg>
 </i>Directory</div>
-<div class="active">
+<div class="active" aria-current="page">
 <i>
 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
 <path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a8 6 0 0 1 16 0v2Z"/>
 </svg>
 </i>Profile</div>
 </nav>
-<div class=status>9:41<svg width="55" height="14" fill="currentColor">
+<div aria-hidden="true" class="status"><span>Example only</span><svg aria-hidden="true" width="55" height="14" fill="currentColor">
 <path d="M0 2q8-4 16 0l-8 10z M18 12l12-11v11z M37 2h15v10H37z M52 5h2v4h-2z"/>
 </svg>
-</div>
-<div class=shade hidden>
-<div class=card role=dialog aria-label="Sign out">
-<div class=big>Sign out of Everyday Hero?</div>
-<p>You can sign back in anytime. Your local Safety Check-In history stays safely on this device.</p>
-<div class=row>
-<button class=plain data-act=stay>Stay Signed In</button>
-<button class=danger data-act=confirm>Sign Out</button>
-</div>
-</div>
 </div>
 </section>
 </div>
@@ -1318,7 +1265,8 @@
 </main>
 <footer>Sample content · Scroll inside each screen to see more. Use the screen menu to explore all nine views.</footer>
 
-<script src="assets/demo.js">
+</div>
+<script src="/assets/demo.js">
 </script>
 </body>
 </html>

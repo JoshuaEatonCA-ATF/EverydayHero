@@ -1,10 +1,54 @@
-const menu=document.querySelector('.menu'),links=document.querySelector('.links'),frame=document.querySelector('iframe'),sel=document.querySelector('select'),btns=document.querySelectorAll('.switch button');function toggle(v){links.classList.toggle('open',v);menu.setAttribute('aria-expanded',v);menu.textContent=v?'×':'☰'}menu.onclick=()=>toggle(!links.classList.contains('open'));links.onclick=()=>toggle(false);
-if(frame && sel){
-sel.onchange=()=>frame.contentWindow.postMessage({screen:+sel.value},'*');btns.forEach((btn,i)=>btn.onclick=()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===btn));frame.contentWindow.postMessage({theme:i?'night':'day'},'*')})
-window.addEventListener('message',e=>{
- if(e.source!==frame.contentWindow||e.data?.type!=='hero-view'||!(/^[0-8]$/).test(e.data.view))return;
- sel.value=e.data.view
-})
-frame.addEventListener('load',()=>frame.contentWindow.postMessage({screen:Number(sel.value),theme:btns[0].getAttribute('aria-pressed')==='true'?'day':'night'},'*'))
+'use strict';
+
+const menu = document.querySelector('.menu');
+const links = document.querySelector('#primary-links');
+if (menu && links) {
+  const narrow = matchMedia('(max-width: 960px)');
+  function setOpen(open) {
+    links.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
+    menu.textContent = open ? '×' : '☰';
+  }
+  menu.addEventListener('click', () => setOpen(!links.classList.contains('open')));
+  links.addEventListener('click', () => setOpen(false));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && links.classList.contains('open')) {
+      setOpen(false);
+      menu.focus();
+    }
+  });
+  function closeOutside(event) {
+    if (!menu.contains(event.target) && !links.contains(event.target)) setOpen(false);
+  }
+  document.addEventListener('click', closeOutside);
+  document.addEventListener('focusin', closeOutside);
+  narrow.addEventListener('change', () => setOpen(false));
+  menu.closest('nav').classList.add('enhanced');
 }
-window.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);menu.focus()}})
+
+const frame = document.querySelector('.phone iframe');
+const picker = document.querySelector('.switch select');
+const themes = [...document.querySelectorAll('.switch button')];
+if (frame && picker && themes.length === 2) {
+  // The sandbox assigns the child an opaque origin. Only send public view settings.
+  function update() {
+    frame.contentWindow.postMessage({
+      screen: Number(picker.value),
+      theme: themes[0].getAttribute('aria-pressed') === 'true' ? 'day' : 'night'
+    }, '*');
+  }
+  window.addEventListener('message', event => {
+    if (event.source !== frame.contentWindow || event.origin !== 'null') return;
+    if (event.data?.type === 'hero-view' && /^[0-8]$/.test(event.data.view)) {
+      picker.value = event.data.view;
+    }
+  });
+  frame.addEventListener('load', update);
+  picker.addEventListener('change', update);
+  themes.forEach(button => button.addEventListener('click', () => {
+    themes.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    update();
+  }));
+  document.querySelector('.tour').classList.add('interactive');
+  frame.src = frame.dataset.src;
+}

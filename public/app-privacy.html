@@ -1,28 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/site.css">
-<style>@media(min-width:801px) and (max-width:1100px){nav .links{gap:14px}nav .links .pill{padding-inline:12px}nav .brand{font-size:21px;gap:8px}}</style>
+<link rel="stylesheet" href="/assets/site.css">
 <title>Draft · Mobile app privacy policy | Everyday Hero</title>
 <meta name="description" content="Draft for the Android prototype. This describes development features and is not a final notice for a released app.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#031831">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://www.everydayhero.help/app-privacy.html">
+</head>
 <body>
 <a class="skip" href="#content">Skip to main content</a>
 <header id="home">
-<nav class=wrap>
-<a class=brand href="index.html#home">Everyday Hero</a>
-<button class=menu aria-label="Menu" aria-expanded=false>☰</button>
-<div class=links>
-<a href="index.html#how">How it works</a>
-<a href="index.html#about">About</a>
-<a href="safety.html">Safety</a>
-<a href="index.html#support">Contribute</a>
-<a href="index.html#contact">Contact</a>
-<a href="index.html#app" class=pill>Explore the app <span class=arrow>→</span>
+<nav class="wrap" aria-label="Primary">
+<a class="brand" href="/#home">Everyday Hero</a>
+<button class="menu" type="button" aria-label="Menu" aria-controls="primary-links" aria-expanded="false">☰</button>
+<div class="links" id="primary-links">
+<a href="/#how">How it works</a>
+<a href="/#about">About</a>
+<a href="/safety.html">Safety</a>
+<a href="/#support">Contribute</a>
+<a href="/#contact">Contact</a>
+<a href="/#app" class="pill">Explore the app <span class="arrow" aria-hidden="true">→</span>
 </a>
 </div>
 </nav>
@@ -36,7 +40,7 @@
 </div></div>
 <div class="wrap reading">
 <h2>Which version are you using?</h2>
-<p>The <a href="privacy.html">website demo</a> uses fictional data. The Android prototype can use local storage or connect to Google Firebase, depending on its configuration. Use fictional details for testing. This draft does not describe a released iPhone app.</p>
+<p>The <a href="/privacy.html">website demo</a> uses fictional data. The Android prototype can use local storage or connect to Google Firebase, depending on its configuration. Use fictional details for testing. This draft does not describe a released iPhone app.</p>
 <h2>Information the prototype can use</h2>
 <ul><li><strong>Account.</strong> Sign-in can involve an email address, Google account, phone verification, user ID, display name and community pledge status. These support authentication and participation.</li>
 <li><strong>Requests and replies.</strong> Your name, request, category, optional photo, area, approximate coordinates for local requests, replies and timestamps can be visible to other signed-in users. Distance filters do not guarantee a restricted audience.</li>
@@ -46,31 +50,32 @@
 <h2>Storage and device controls</h2>
 <p>Connected builds can use Google Firebase for authentication, database records, photo storage and notifications. Data may be cached on your device and processed outside Canada. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. You can change approximate location and notification permissions in Android settings. Doing so may limit filtering or reminders.</p>
 <h2>Questions and deletion</h2>
-<p>Contact EATŪN Technologies at <a href="mailto:contact@eatun.ca?subject=App%20privacy">contact@eatun.ca</a> or follow the <a href="retention.html#delete">data request steps</a>. Removing the app does not erase server records.</p>
+<p>Contact EATŪN Technologies at <a href="mailto:contact@eatun.ca?subject=App%20privacy">contact@eatun.ca</a> or follow the <a href="/retention.html#delete">data request steps</a>. Removing the app does not erase server records.</p>
 <p>Production age eligibility, storage locations, backup exclusions, retention periods and account deletion procedures remain to be confirmed. Review the final policy before sharing personal information.</p>
-<div class="policy-links"><a href="policies.html">All policies →</a><a href="index.html#contact">Contact EATŪN →</a></div>
+<div class="policy-links"><a href="/policies.html">All policies <span aria-hidden="true">→</span></a><a href="/#contact">Contact EATŪN <span aria-hidden="true">→</span></a></div>
 </div>
 </main>
 <footer>
-<div class=wrap>
-<a class=brand href="index.html">Everyday Hero</a>
+<div class="wrap">
+<a class="brand" href="/">Everyday Hero</a>
 <span>Dedicated to Hailey Alexander</span>
-<a href="index.html#support">Community support</a>
-<a href="https://www.facebook.com/EverydayHeroAPP/" target="_blank" rel="noopener noreferrer">Find us on Facebook ↗</a>
+<a href="/#support">Community support</a>
+<a href="https://www.facebook.com/EverydayHeroAPP/" target="_blank" rel="noopener noreferrer">Find us on Facebook <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
 <div class="policy-links" role="navigation" aria-label="Policies and safety">
-<a href="safety.html">Safety</a>
-<a href="crisis.html">Crisis help</a>
-<a href="child-protection.html">Child protection</a>
-<a href="reporting.html">Report a concern</a>
-<a href="privacy.html">Privacy</a>
-<a href="terms.html">Terms</a>
-<a href="accessibility.html">Accessibility</a>
-<a href="policies.html"><strong>All policies</strong></a>
-<a href="#home">Back to top ↑</a>
+<a href="/safety.html">Safety</a>
+<a href="/crisis.html">Crisis help</a>
+<a href="/child-protection.html">Child protection</a>
+<a href="/reporting.html">Report a concern</a>
+<a href="/privacy.html">Privacy</a>
+<a href="/terms.html">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
+<a href="/policies.html"><strong>All policies</strong></a>
+<a href="#home">Back to top <span aria-hidden="true">↑</span></a>
 </div>
+<small>© 2026 EATŪN Technologies · Nova Scotia, Canada</small>
 </div>
 </footer>
-<script src="assets/site.js">
+<script src="/assets/site.js">
 </script>
 </body>
 </html>

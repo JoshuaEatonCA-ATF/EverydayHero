@@ -1,0 +1,99 @@
+"""Offline release checks. Run with python scripts/check.py from any directory."""
+import json
+import re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from xml.etree import ElementTree
+
+ROOT = Path(__file__).resolve().parents[1] / "public"
+ORIGIN = "https://www.everydayhero.help"
+errors = []
+
+
+def check(ok, where, message):
+    if not ok:
+        errors.append(f"{where}: {message}")
+
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.path = path
+        self.url = ORIGIN + ("/" if path == "/index.html" else path)
+        self.ids = set()
+        self.links = []
+        self.canonicals = []
+        self.metadata = {}
+        self.text = (ROOT / path[1:]).read_text(encoding="utf-8")
+        self.feed(self.text)
+        self.close()
+
+    def handle_starttag(self, tag, attributes):
+        a = dict(attributes)
+        check(len(a) == len(attributes), self.path, f"duplicate attribute on {tag}")
+        check("style" not in a and tag != "style", self.path, "inline CSS blocked by CSP")
+        if tag == "script" and "src" not in a:
+            check(a.get("type") == "application/ld+json", self.path, "inline script")
+        if "id" in a:
+            check(a["id"] not in self.ids, self.path, f"duplicate ID {a['id']}")
+            self.ids.add(a["id"])
+        if tag == "meta":
+            self.metadata[a.get("name", a.get("property"))] = a.get("content", "")
+        if a.get("rel") == "canonical":
+            self.canonicals.append(a.get("href"))
+        for key in ("href", "src", "data-src"):
+            if key in a:
+                self.links.append(a[key])
+
+
+pages = {"/" + f.name: Page("/" + f.name) for f in ROOT.glob("*.html")}
+listed = set()
+chrome = {}
+for path, page in pages.items():
+    if path != "/404.html":
+        check(page.canonicals == [page.url], path, "wrong canonical")
+    if path in {"/demo.html", "/app-privacy.html", "/app-terms.html", "/404.html"}:
+        check(page.metadata.get("robots") == "noindex", path, "missing noindex")
+    else:
+        listed.add(page.url)
+        check("noindex" not in page.metadata.get("robots", ""), path, "unexpected noindex")
+        check(page.metadata.get("og:url") == page.url, path, "wrong og:url")
+        check(page.metadata.get("og:image") == ORIGIN + "/assets/og-card.jpg", path, "social card")
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', page.text, re.S)
+        check(blocks and all(json.loads(b).get("@graph") for b in blocks), path, "invalid JSON-LD")
+    if path != "/demo.html":
+        for tag in ("header", "footer"):
+            match = re.search(f"<{tag}.*?</{tag}>", page.text, re.S)
+            if not match:
+                errors.append(f"{path}: missing {tag}")
+                continue
+            common = match[0].replace(' aria-current="page"', '').replace('href="#', 'href="/#')
+            common = common.replace('href="/#home"', 'href="/"')
+            check(common == chrome.setdefault(tag, common), path, f"inconsistent {tag}")
+    for link in page.links:
+        if link.startswith(("tel:", "sms:")):
+            check(re.fullmatch(r"(?:tel|sms):\+?[0-9]+", link), path, "invalid link " + link)
+            continue
+        target = urlsplit(urljoin(page.url, link))
+        if target.scheme == "mailto" or target.hostname != "www.everydayhero.help":
+            continue
+        dest = "/index.html" if target.path == "/" else target.path
+        check((ROOT / dest[1:]).is_file(), path, "missing " + dest)
+        if target.fragment:
+            check(dest in pages and target.fragment in pages[dest].ids, path, "bad anchor " + link)
+    check("oai_link_source" not in page.text, path, "link annotation")
+for path in ["/safety.html", "/crisis.html"]:
+    for link in ("tel:911", "tel:988", "sms:988"):
+        check(link in pages[path].links, path, "missing " + link)
+for css in ROOT.glob("assets/*.css"):
+    for ref in re.findall(r'url\(["\']?([^"\')]+)', css.read_text(encoding="utf-8")):
+        check((css.parent / ref).is_file(), css.name, "missing " + ref)
+for icon in json.loads((ROOT / "site.webmanifest").read_text(encoding="utf-8"))["icons"]:
+    check((ROOT / icon["src"].lstrip("/")).is_file(), "manifest", "missing icon")
+sitemap = [e.text for e in ElementTree.parse(ROOT / "sitemap.xml").iterfind(".//{*}loc")]
+check(sorted(listed) == sorted(sitemap), "sitemap", "public URL mismatch")
+check(f"Sitemap: {ORIGIN}/sitemap.xml" in (ROOT / "robots.txt").read_text(), "robots", "sitemap")
+if errors:
+    raise SystemExit("\n".join(errors))
+print(f"Passed: {len(pages)} HTML files, {len(listed)} indexable pages, links, metadata and crisis contacts.")

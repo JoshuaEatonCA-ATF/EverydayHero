@@ -1,52 +1,71 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/site.css">
-<style>@media(min-width:801px) and (max-width:1100px){nav .links{gap:14px}nav .links .pill{padding-inline:12px}nav .brand{font-size:21px;gap:8px}}</style>
+<link rel="preload" as="image" href="/assets/park-mobile.webp" media="(max-width:800px)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/park.webp" media="(width > 800px)" fetchpriority="high">
+<link rel="stylesheet" href="/assets/site.css">
 <title>Everyday Hero | Free community help and peer support</title>
 <meta name="description" content="Explore Everyday Hero, a free app in development for neighbours to ask for practical help, offer their skills and find someone to talk to.">
 <meta name="theme-color" content="#031831">
 <meta name="referrer" content="no-referrer">
-<meta property="og:title" content="Everyday Hero — Ordinary people. Extraordinary kindness.">
-<meta property="og:description" content="See how neighbours can ask for a hand, offer help and make plans together.">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:title" content="Everyday Hero | Free community help and peer support">
+<meta property="og:description" content="Explore Everyday Hero, a free app in development for neighbours to ask for practical help, offer their skills and find someone to talk to.">
+<meta property="og:site_name" content="Everyday Hero">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://www.everydayhero.help/">
+<meta property="og:image" content="https://www.everydayhero.help/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Everyday Hero. Ordinary people. Extraordinary kindness. Two neighbours talking on a park bench.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Everyday Hero | Free community help and peer support">
+<meta name="twitter:description" content="Explore Everyday Hero, a free app in development for neighbours to ask for practical help, offer their skills and find someone to talk to.">
+<meta name="twitter:image" content="https://www.everydayhero.help/assets/og-card.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.everydayhero.help/#operator","name":"EATŪN Technologies","url":"https://www.eatun.tech/"},{"@type":"WebSite","@id":"https://www.everydayhero.help/#website","name":"Everyday Hero","url":"https://www.everydayhero.help/","inLanguage":"en-CA","publisher":{"@id":"https://www.everydayhero.help/#operator"}}]}</script>
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://www.everydayhero.help/">
+</head>
 <body>
 <a class="skip" href="#content">Skip to main content</a>
 <header id="home">
-<nav class=wrap>
-<a class=brand href="#home">Everyday Hero</a>
-<button class=menu aria-label="Menu" aria-expanded=false>☰</button>
-<div class=links>
+<nav class="wrap" aria-label="Primary">
+<a class="brand" href="#home">Everyday Hero</a>
+<button class="menu" type="button" aria-label="Menu" aria-controls="primary-links" aria-expanded="false">☰</button>
+<div class="links" id="primary-links">
 <a href="#how">How it works</a>
 <a href="#about">About</a>
-<a href="safety.html">Safety</a>
+<a href="/safety.html">Safety</a>
 <a href="#support">Contribute</a>
 <a href="#contact">Contact</a>
-<a href="#app" class=pill>Explore the app <span class=arrow>→</span>
+<a href="#app" class="pill">Explore the app <span class="arrow" aria-hidden="true">→</span>
 </a>
 </div>
 </nav>
 </header>
 <main id="content" tabindex="-1">
-<div class=hero>
-<div class=wrap>
+<aside class="urgent-note" aria-label="Urgent help">In immediate danger? Call <a href="tel:911">911 in Canada</a> or your local emergency number. <a href="/crisis.html">Crisis support</a></aside>
+<div class="hero">
+<div class="wrap">
 <h1>Ordinary people.<br>
 <span>Extraordinary<br>kindness.</span>
 </h1>
-<p>We’re building a free app that connects people who need a hand with neighbours willing to share their time, skills or company.</p>
-<div class=actions>
-<a class=pill href="#app">Explore the app <span class=arrow>→</span>
+<p>We’re building a free mobile app that connects people who need a hand with neighbours willing to share their time, skills or company.</p>
+<div class="actions">
+<a class="pill" href="#app">Explore the app <span class="arrow" aria-hidden="true">→</span>
 </a>
-<a href="#how">How it works　↓</a>
+<a href="#how">How it works <span aria-hidden="true">↓</span></a>
 </div>
 </div>
 </div>
-<section class="how wrap" id=how>
-<div class=kicker>How it works</div>
+<section class="how wrap" id="how">
+<div class="kicker">How it works</div>
 <h2>Everyone can be someone’s hero.</h2>
-<div class=columns>
+<div class="columns">
 <article>
 <svg viewBox="0 0 24 24" aria-hidden="true">
 <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v12H9l-5 4V5z M8 10h8m-8 3h4"/>
@@ -66,17 +85,18 @@
 <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5ZM8 12l3 3 5-6"/>
 </svg>
 <h3>Choose how to connect</h3>
-<p>Choose whose offer to accept. Use private chat to make plans and set a check-in timer if you meet.</p>
+<p>Choose whose offer to accept. If you meet, agree on a check-in plan with someone you trust.</p>
 </article>
 </div>
 </section>
-<section class=deep id=app>
+<section class="deep" id="app">
 <div class="wrap tour">
 <div>
-<div class=kicker>Inside Everyday Hero</div>
+<div class="kicker">Inside Everyday Hero</div>
 <h2>Take a look around.</h2>
-<p>Browse local requests, explore peer support or see how a safety check-in works. Choose a screen and switch between light and dark.</p>
-<div class=switch role="group" aria-label="App preview controls">
+<p class="instructions">Choose a sample screen, then switch between light and dark. Try the feed, a request or a private chat.</p>
+<noscript><p>The interactive preview needs JavaScript. The written tour below covers the same examples.</p></noscript>
+<div class="switch" role="group" aria-label="App preview controls">
 <select aria-label="App screen">
 <option value="0" >Splash</option>
 <option value="1" >Sign-in</option>
@@ -88,81 +108,77 @@
 <option value="7" >Directory</option>
 <option value="8" >Profile</option>
 </select>
-<button aria-pressed=false>Light</button>
-<button aria-pressed=true>Dark</button>
+<button aria-pressed="false">Light</button>
+<button aria-pressed="true">Dark</button>
 </div>
 <small>Interactive demo with fictional examples. Sign-in, messaging, calls and safety alerts are disabled.</small>
-<a class="tour-text" href="accessibility.html#overview">Read the app tour in words →</a>
-<div class="store-badges" style="margin-top:30px">
-<div class="kicker" style="margin-bottom:12px">Coming soon</div>
-<div style="display:flex;align-items:center;gap:4.7%;max-width:312px">
-<img alt="App Store" width="141" height="47" style="width:44.8%;height:auto" src="data:image/svg+xml,%3Csvg%20id%3D%22livetype%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22119.66407%22%20height%3D%2240%22%20viewBox%3D%220%200%20119.66407%2040%22%3E%0A%20%20%3Ctitle%3EDownload_on_the_App_Store_Badge_US-UK_RGB_blk_4SVG_092917%3C%2Ftitle%3E%0A%20%20%3Cg%3E%0A%20%20%20%20%3Cg%3E%0A%20%20%20%20%20%20%3Cg%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M110.13477%2C0H9.53468c-.3667%2C0-.729%2C0-1.09473.002-.30615.002-.60986.00781-.91895.0127A13.21476%2C13.21476%2C0%2C0%2C0%2C5.5171.19141a6.66509%2C6.66509%2C0%2C0%2C0-1.90088.627A6.43779%2C6.43779%2C0%2C0%2C0%2C1.99757%2C1.99707%2C6.25844%2C6.25844%2C0%2C0%2C0%2C.81935%2C3.61816a6.60119%2C6.60119%2C0%2C0%2C0-.625%2C1.90332%2C12.993%2C12.993%2C0%2C0%2C0-.1792%2C2.002C.00587%2C7.83008.00489%2C8.1377%2C0%2C8.44434V31.5586c.00489.3105.00587.6113.01515.9219a12.99232%2C12.99232%2C0%2C0%2C0%2C.1792%2C2.0019%2C6.58756%2C6.58756%2C0%2C0%2C0%2C.625%2C1.9043A6.20778%2C6.20778%2C0%2C0%2C0%2C1.99757%2C38.001a6.27445%2C6.27445%2C0%2C0%2C0%2C1.61865%2C1.1787%2C6.70082%2C6.70082%2C0%2C0%2C0%2C1.90088.6308%2C13.45514%2C13.45514%2C0%2C0%2C0%2C2.0039.1768c.30909.0068.6128.0107.91895.0107C8.80567%2C40%2C9.168%2C40%2C9.53468%2C40H110.13477c.3594%2C0%2C.7246%2C0%2C1.084-.002.3047%2C0%2C.6172-.0039.9219-.0107a13.279%2C13.279%2C0%2C0%2C0%2C2-.1768%2C6.80432%2C6.80432%2C0%2C0%2C0%2C1.9082-.6308%2C6.27742%2C6.27742%2C0%2C0%2C0%2C1.6172-1.1787%2C6.39482%2C6.39482%2C0%2C0%2C0%2C1.1816-1.6143%2C6.60413%2C6.60413%2C0%2C0%2C0%2C.6191-1.9043%2C13.50643%2C13.50643%2C0%2C0%2C0%2C.1856-2.0019c.0039-.3106.0039-.6114.0039-.9219.0078-.3633.0078-.7246.0078-1.0938V9.53613c0-.36621%2C0-.72949-.0078-1.09179%2C0-.30664%2C0-.61426-.0039-.9209a13.5071%2C13.5071%2C0%2C0%2C0-.1856-2.002%2C6.6177%2C6.6177%2C0%2C0%2C0-.6191-1.90332%2C6.46619%2C6.46619%2C0%2C0%2C0-2.7988-2.7998%2C6.76754%2C6.76754%2C0%2C0%2C0-1.9082-.627%2C13.04394%2C13.04394%2C0%2C0%2C0-2-.17676c-.3047-.00488-.6172-.01074-.9219-.01269-.3594-.002-.7246-.002-1.084-.002Z%22%20style%3D%22fill%3A%20%23a6a6a6%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M8.44483%2C39.125c-.30468%2C0-.602-.0039-.90429-.0107a12.68714%2C12.68714%2C0%2C0%2C1-1.86914-.1631%2C5.88381%2C5.88381%2C0%2C0%2C1-1.65674-.5479%2C5.40573%2C5.40573%2C0%2C0%2C1-1.397-1.0166%2C5.32082%2C5.32082%2C0%2C0%2C1-1.02051-1.3965%2C5.72186%2C5.72186%2C0%2C0%2C1-.543-1.6572%2C12.41351%2C12.41351%2C0%2C0%2C1-.1665-1.875c-.00634-.2109-.01464-.9131-.01464-.9131V8.44434S.88185%2C7.75293.8877%2C7.5498a12.37039%2C12.37039%2C0%2C0%2C1%2C.16553-1.87207%2C5.7555%2C5.7555%2C0%2C0%2C1%2C.54346-1.6621A5.37349%2C5.37349%2C0%2C0%2C1%2C2.61183%2C2.61768%2C5.56543%2C5.56543%2C0%2C0%2C1%2C4.01417%2C1.59521a5.82309%2C5.82309%2C0%2C0%2C1%2C1.65332-.54394A12.58589%2C12.58589%2C0%2C0%2C1%2C7.543.88721L8.44532.875H111.21387l.9131.0127a12.38493%2C12.38493%2C0%2C0%2C1%2C1.8584.16259%2C5.93833%2C5.93833%2C0%2C0%2C1%2C1.6709.54785%2C5.59374%2C5.59374%2C0%2C0%2C1%2C2.415%2C2.41993%2C5.76267%2C5.76267%2C0%2C0%2C1%2C.5352%2C1.64892%2C12.995%2C12.995%2C0%2C0%2C1%2C.1738%2C1.88721c.0029.2832.0029.5874.0029.89014.0079.375.0079.73193.0079%2C1.09179V30.4648c0%2C.3633%2C0%2C.7178-.0079%2C1.0752%2C0%2C.3252%2C0%2C.6231-.0039.9297a12.73126%2C12.73126%2C0%2C0%2C1-.1709%2C1.8535%2C5.739%2C5.739%2C0%2C0%2C1-.54%2C1.67%2C5.48029%2C5.48029%2C0%2C0%2C1-1.0156%2C1.3857%2C5.4129%2C5.4129%2C0%2C0%2C1-1.3994%2C1.0225%2C5.86168%2C5.86168%2C0%2C0%2C1-1.668.5498%2C12.54218%2C12.54218%2C0%2C0%2C1-1.8692.1631c-.2929.0068-.5996.0107-.8974.0107l-1.084.002Z%22%2F%3E%0A%20%20%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%20%20%3Cg%20id%3D%22_Group_%22%20data-name%3D%22%26lt%3BGroup%26gt%3B%22%3E%0A%20%20%20%20%20%20%20%20%3Cg%20id%3D%22_Group_2%22%20data-name%3D%22%26lt%3BGroup%26gt%3B%22%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cg%20id%3D%22_Group_3%22%20data-name%3D%22%26lt%3BGroup%26gt%3B%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cpath%20id%3D%22_Path_%22%20data-name%3D%22%26lt%3BPath%26gt%3B%22%20d%3D%22M24.76888%2C20.30068a4.94881%2C4.94881%2C0%2C0%2C1%2C2.35656-4.15206%2C5.06566%2C5.06566%2C0%2C0%2C0-3.99116-2.15768c-1.67924-.17626-3.30719%2C1.00483-4.1629%2C1.00483-.87227%2C0-2.18977-.98733-3.6085-.95814a5.31529%2C5.31529%2C0%2C0%2C0-4.47292%2C2.72787c-1.934%2C3.34842-.49141%2C8.26947%2C1.3612%2C10.97608.9269%2C1.32535%2C2.01018%2C2.8058%2C3.42763%2C2.7533%2C1.38706-.05753%2C1.9051-.88448%2C3.5794-.88448%2C1.65876%2C0%2C2.14479.88448%2C3.591.8511%2C1.48838-.02416%2C2.42613-1.33124%2C3.32051-2.66914a10.962%2C10.962%2C0%2C0%2C0%2C1.51842-3.09251A4.78205%2C4.78205%2C0%2C0%2C1%2C24.76888%2C20.30068Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cpath%20id%3D%22_Path_2%22%20data-name%3D%22%26lt%3BPath%26gt%3B%22%20d%3D%22M22.03725%2C12.21089a4.87248%2C4.87248%2C0%2C0%2C0%2C1.11452-3.49062%2C4.95746%2C4.95746%2C0%2C0%2C0-3.20758%2C1.65961%2C4.63634%2C4.63634%2C0%2C0%2C0-1.14371%2C3.36139A4.09905%2C4.09905%2C0%2C0%2C0%2C22.03725%2C12.21089Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%20%20%20%20%3Cg%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M42.30227%2C27.13965h-4.7334l-1.13672%2C3.35645H34.42727l4.4834-12.418h2.083l4.4834%2C12.418H43.438ZM38.0591%2C25.59082h3.752l-1.84961-5.44727h-.05176Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M55.15969%2C25.96973c0%2C2.81348-1.50586%2C4.62109-3.77832%2C4.62109a3.0693%2C3.0693%2C0%2C0%2C1-2.84863-1.584h-.043v4.48438h-1.8584V21.44238H48.4302v1.50586h.03418a3.21162%2C3.21162%2C0%2C0%2C1%2C2.88281-1.60059C53.645%2C21.34766%2C55.15969%2C23.16406%2C55.15969%2C25.96973Zm-1.91016%2C0c0-1.833-.94727-3.03809-2.39258-3.03809-1.41992%2C0-2.375%2C1.23047-2.375%2C3.03809%2C0%2C1.82422.95508%2C3.0459%2C2.375%2C3.0459C52.30227%2C29.01563%2C53.24953%2C27.81934%2C53.24953%2C25.96973Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M65.12453%2C25.96973c0%2C2.81348-1.50586%2C4.62109-3.77832%2C4.62109a3.0693%2C3.0693%2C0%2C0%2C1-2.84863-1.584h-.043v4.48438h-1.8584V21.44238H58.395v1.50586h.03418A3.21162%2C3.21162%2C0%2C0%2C1%2C61.312%2C21.34766C63.60988%2C21.34766%2C65.12453%2C23.16406%2C65.12453%2C25.96973Zm-1.91016%2C0c0-1.833-.94727-3.03809-2.39258-3.03809-1.41992%2C0-2.375%2C1.23047-2.375%2C3.03809%2C0%2C1.82422.95508%2C3.0459%2C2.375%2C3.0459C62.26711%2C29.01563%2C63.21438%2C27.81934%2C63.21438%2C25.96973Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M71.71047%2C27.03613c.1377%2C1.23145%2C1.334%2C2.04%2C2.96875%2C2.04%2C1.56641%2C0%2C2.69336-.80859%2C2.69336-1.91895%2C0-.96387-.67969-1.541-2.28906-1.93652l-1.60937-.3877c-2.28027-.55078-3.33887-1.61719-3.33887-3.34766%2C0-2.14258%2C1.86719-3.61426%2C4.51855-3.61426%2C2.624%2C0%2C4.42285%2C1.47168%2C4.4834%2C3.61426h-1.876c-.1123-1.23926-1.13672-1.9873-2.63379-1.9873s-2.52148.75684-2.52148%2C1.8584c0%2C.87793.6543%2C1.39453%2C2.25488%2C1.79l1.36816.33594c2.54785.60254%2C3.60645%2C1.626%2C3.60645%2C3.44238%2C0%2C2.32324-1.85059%2C3.77832-4.79395%2C3.77832-2.75391%2C0-4.61328-1.4209-4.7334-3.667Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M83.34621%2C19.2998v2.14258h1.72168v1.47168H83.34621v4.99121c0%2C.77539.34473%2C1.13672%2C1.10156%2C1.13672a5.80752%2C5.80752%2C0%2C0%2C0%2C.61133-.043v1.46289a5.10351%2C5.10351%2C0%2C0%2C1-1.03223.08594c-1.833%2C0-2.54785-.68848-2.54785-2.44434V22.91406H80.16262V21.44238H81.479V19.2998Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M86.065%2C25.96973c0-2.84863%2C1.67773-4.63867%2C4.29395-4.63867%2C2.625%2C0%2C4.29492%2C1.79%2C4.29492%2C4.63867%2C0%2C2.85645-1.66113%2C4.63867-4.29492%2C4.63867C87.72609%2C30.6084%2C86.065%2C28.82617%2C86.065%2C25.96973Zm6.69531%2C0c0-1.9541-.89551-3.10742-2.40137-3.10742s-2.40039%2C1.16211-2.40039%2C3.10742c0%2C1.96191.89453%2C3.10645%2C2.40039%2C3.10645S92.76027%2C27.93164%2C92.76027%2C25.96973Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M96.18606%2C21.44238h1.77246v1.541h.043a2.1594%2C2.1594%2C0%2C0%2C1%2C2.17773-1.63574%2C2.86616%2C2.86616%2C0%2C0%2C1%2C.63672.06934v1.73828a2.59794%2C2.59794%2C0%2C0%2C0-.835-.1123%2C1.87264%2C1.87264%2C0%2C0%2C0-1.93652%2C2.083v5.37012h-1.8584Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M109.3843%2C27.83691c-.25%2C1.64355-1.85059%2C2.77148-3.89844%2C2.77148-2.63379%2C0-4.26855-1.76465-4.26855-4.5957%2C0-2.83984%2C1.64355-4.68164%2C4.19043-4.68164%2C2.50488%2C0%2C4.08008%2C1.7207%2C4.08008%2C4.46582v.63672h-6.39453v.1123a2.358%2C2.358%2C0%2C0%2C0%2C2.43555%2C2.56445%2C2.04834%2C2.04834%2C0%2C0%2C0%2C2.09082-1.27344Zm-6.28223-2.70215h4.52637a2.1773%2C2.1773%2C0%2C0%2C0-2.2207-2.29785A2.292%2C2.292%2C0%2C0%2C0%2C103.10207%2C25.13477Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Cg%20id%3D%22_Group_4%22%20data-name%3D%22%26lt%3BGroup%26gt%3B%22%3E%0A%20%20%20%20%20%20%3Cg%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M37.82619%2C8.731a2.63964%2C2.63964%2C0%2C0%2C1%2C2.80762%2C2.96484c0%2C1.90625-1.03027%2C3.002-2.80762%2C3.002H35.67092V8.731Zm-1.22852%2C5.123h1.125a1.87588%2C1.87588%2C0%2C0%2C0%2C1.96777-2.146%2C1.881%2C1.881%2C0%2C0%2C0-1.96777-2.13379h-1.125Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M41.68068%2C12.44434a2.13323%2C2.13323%2C0%2C1%2C1%2C4.24707%2C0%2C2.13358%2C2.13358%2C0%2C1%2C1-4.24707%2C0Zm3.333%2C0c0-.97607-.43848-1.54687-1.208-1.54687-.77246%2C0-1.207.5708-1.207%2C1.54688%2C0%2C.98389.43457%2C1.55029%2C1.207%2C1.55029C44.57522%2C13.99463%2C45.01369%2C13.42432%2C45.01369%2C12.44434Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M51.57326%2C14.69775h-.92187l-.93066-3.31641h-.07031l-.92676%2C3.31641h-.91309l-1.24121-4.50293h.90137l.80664%2C3.436h.06641l.92578-3.436h.85254l.92578%2C3.436h.07031l.80273-3.436h.88867Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M53.85354%2C10.19482H54.709v.71533h.06641a1.348%2C1.348%2C0%2C0%2C1%2C1.34375-.80225%2C1.46456%2C1.46456%2C0%2C0%2C1%2C1.55859%2C1.6748v2.915h-.88867V12.00586c0-.72363-.31445-1.0835-.97168-1.0835a1.03294%2C1.03294%2C0%2C0%2C0-1.0752%2C1.14111v2.63428h-.88867Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M59.09377%2C8.437h.88867v6.26074h-.88867Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M61.21779%2C12.44434a2.13346%2C2.13346%2C0%2C1%2C1%2C4.24756%2C0%2C2.1338%2C2.1338%2C0%2C1%2C1-4.24756%2C0Zm3.333%2C0c0-.97607-.43848-1.54687-1.208-1.54687-.77246%2C0-1.207.5708-1.207%2C1.54688%2C0%2C.98389.43457%2C1.55029%2C1.207%2C1.55029C64.11232%2C13.99463%2C64.5508%2C13.42432%2C64.5508%2C12.44434Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M66.4009%2C13.42432c0-.81055.60352-1.27783%2C1.6748-1.34424l1.21973-.07031v-.38867c0-.47559-.31445-.74414-.92187-.74414-.49609%2C0-.83984.18213-.93848.50049h-.86035c.09082-.77344.81836-1.26953%2C1.83984-1.26953%2C1.12891%2C0%2C1.76563.562%2C1.76563%2C1.51318v3.07666h-.85547v-.63281h-.07031a1.515%2C1.515%2C0%2C0%2C1-1.35254.707A1.36026%2C1.36026%2C0%2C0%2C1%2C66.4009%2C13.42432Zm2.89453-.38477v-.37646l-1.09961.07031c-.62012.0415-.90137.25244-.90137.64941%2C0%2C.40527.35156.64111.835.64111A1.0615%2C1.0615%2C0%2C0%2C0%2C69.29543%2C13.03955Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M71.34816%2C12.44434c0-1.42285.73145-2.32422%2C1.86914-2.32422a1.484%2C1.484%2C0%2C0%2C1%2C1.38086.79h.06641V8.437h.88867v6.26074h-.85156v-.71143h-.07031a1.56284%2C1.56284%2C0%2C0%2C1-1.41406.78564C72.0718%2C14.772%2C71.34816%2C13.87061%2C71.34816%2C12.44434Zm.918%2C0c0%2C.95508.4502%2C1.52979%2C1.20313%2C1.52979.749%2C0%2C1.21191-.583%2C1.21191-1.52588%2C0-.93848-.46777-1.52979-1.21191-1.52979C72.72121%2C10.91846%2C72.26613%2C11.49707%2C72.26613%2C12.44434Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M79.23%2C12.44434a2.13323%2C2.13323%2C0%2C1%2C1%2C4.24707%2C0%2C2.13358%2C2.13358%2C0%2C1%2C1-4.24707%2C0Zm3.333%2C0c0-.97607-.43848-1.54687-1.208-1.54687-.77246%2C0-1.207.5708-1.207%2C1.54688%2C0%2C.98389.43457%2C1.55029%2C1.207%2C1.55029C82.12453%2C13.99463%2C82.563%2C13.42432%2C82.563%2C12.44434Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M84.66945%2C10.19482h.85547v.71533h.06641a1.348%2C1.348%2C0%2C0%2C1%2C1.34375-.80225%2C1.46456%2C1.46456%2C0%2C0%2C1%2C1.55859%2C1.6748v2.915H87.605V12.00586c0-.72363-.31445-1.0835-.97168-1.0835a1.03294%2C1.03294%2C0%2C0%2C0-1.0752%2C1.14111v2.63428h-.88867Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M93.51516%2C9.07373v1.1416h.97559v.74854h-.97559V13.2793c0%2C.47168.19434.67822.63672.67822a2.96657%2C2.96657%2C0%2C0%2C0%2C.33887-.02051v.74023a2.9155%2C2.9155%2C0%2C0%2C1-.4834.04541c-.98828%2C0-1.38184-.34766-1.38184-1.21582v-2.543h-.71484v-.74854h.71484V9.07373Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M95.70461%2C8.437h.88086v2.48145h.07031a1.3856%2C1.3856%2C0%2C0%2C1%2C1.373-.80664%2C1.48339%2C1.48339%2C0%2C0%2C1%2C1.55078%2C1.67871v2.90723H98.69v-2.688c0-.71924-.335-1.0835-.96289-1.0835a1.05194%2C1.05194%2C0%2C0%2C0-1.13379%2C1.1416v2.62988h-.88867Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M104.76125%2C13.48193a1.828%2C1.828%2C0%2C0%2C1-1.95117%2C1.30273A2.04531%2C2.04531%2C0%2C0%2C1%2C100.73%2C12.46045a2.07685%2C2.07685%2C0%2C0%2C1%2C2.07617-2.35254c1.25293%2C0%2C2.00879.856%2C2.00879%2C2.27V12.688h-3.17969v.0498a1.1902%2C1.1902%2C0%2C0%2C0%2C1.19922%2C1.29%2C1.07934%2C1.07934%2C0%2C0%2C0%2C1.07129-.5459Zm-3.126-1.45117h2.27441a1.08647%2C1.08647%2C0%2C0%2C0-1.1084-1.1665A1.15162%2C1.15162%2C0%2C0%2C0%2C101.63527%2C12.03076Z%22%20style%3D%22fill%3A%20%23fff%22%2F%3E%0A%20%20%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E">
-<img alt="Google Play" width="159" height="47" style="width:50.5%;height:auto;border-radius:3.72% / 12.5%;outline:1px solid #a6a6a6;outline-offset:-1px" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20239%2070.9%22%3E%0A%20%20%3Crect%20x%3D%22-.1%22%20width%3D%22239.2%22%20height%3D%2270.9%22%20rx%3D%228.9%22%20ry%3D%228.9%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M83.9%2018.1c0%201.5-.4%202.7-1.3%203.6-1%201-2.3%201.6-4%201.6s-2.8-.6-3.8-1.6c-1.1-1-1.6-2.4-1.6-4s.5-2.9%201.6-4c1-1%202.4-1.5%203.9-1.5.7%200%201.5.1%202.2.4a4%204%200%200%201%201.6%201.2l-1%201a3.6%203.6%200%200%200-2.8-1.3c-1.1%200-2.1.4-3%201.1s-1.1%201.9-1.1%203.1.4%202.3%201.2%203a4%204%200%200%200%202.9%201.2%204%204%200%200%200%203-1.1c.5-.6.8-1.3.8-2.2h-3.8v-1.3h5.1l.1.8Zm8.1-4.4h-4.8v3.4h4.4v1.3h-4.4v3.3h4.9V23h-6.2V12.4H92v1.3Zm5.8%209.3h-1.3v-9.3h-3v-1.3h7.3v1.3h-3V23Zm8.2%200V12.4h1.4V23h-1.3Zm7.5%200h-1.4v-9.3h-3v-1.3h7.4v1.3h-3V23Zm16.8-1.3c-1%201-2.3%201.6-3.9%201.6s-2.9-.6-3.9-1.6a5.8%205.8%200%200%201%200-8c1-1%202.3-1.5%203.9-1.5s2.8.5%203.9%201.6c1%201%201.6%202.4%201.6%204s-.6%202.8-1.6%203.9Zm-6.8-1c.8.9%201.8%201.3%203%201.3s2-.4%202.8-1.2c.8-.8%201.2-1.8%201.2-3s-.4-2.3-1.2-3.1c-.8-.8-1.8-1.2-2.9-1.2s-2%20.4-2.9%201.2c-.8.8-1.2%201.8-1.2%203s.4%202.3%201.2%203Zm10.3%202.3V12.4h1.6l5.2%208.3v-8.3h1.4V23h-1.4l-5.5-8.6V23h-1.3Z%22%20style%3D%22stroke%3A%23fff%3Bstroke-miterlimit%3A10%3Bstroke-width%3A.2px%3Bfill%3A%23fff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M120.6%2038.5c-4.2%200-7.5%203.2-7.5%207.6s3.4%207.5%207.5%207.5%207.6-3.2%207.6-7.5-3.4-7.6-7.6-7.6Zm0%2012.1c-2.3%200-4.2-1.8-4.2-4.5s2-4.6%204.2-4.6%204.3%201.9%204.3%204.6-2%204.5-4.3%204.5Zm-16.5-12c-4.2%200-7.5%203.1-7.5%207.5s3.4%207.5%207.5%207.5%207.6-3.2%207.6-7.5-3.4-7.6-7.6-7.6Zm0%2012c-2.3%200-4.2-1.8-4.2-4.5s2-4.6%204.2-4.6%204.3%201.9%204.3%204.6-2%204.5-4.3%204.5Zm-19.6-9.8v3.3H92a6.7%206.7%200%200%201-1.7%204%207.8%207.8%200%200%201-6%202.3%208.4%208.4%200%200%201-8.3-8.5%208.4%208.4%200%200%201%2014.1-6.2l2.3-2.3c-2-1.8-4.4-3.2-8-3.2-6.5%200-11.9%205.3-11.9%2011.7s5.5%2011.7%2012%2011.7c3.5%200%206-1.1%208.1-3.3%202.2-2%202.8-5%202.8-7.5%200-.7%200-1.4-.2-2H84.5Zm80.3%202.5c-.7-1.6-2.6-4.8-6.5-4.8s-7.1%203-7.1%207.6c0%204.2%203.2%207.5%207.5%207.5%203.4%200%205.4-2.1%206.2-3.3l-2.5-1.8c-.9%201.3-2%202.1-3.7%202.1s-3-.8-3.7-2.3l10.1-4.1-.3-.9Zm-10.3%202.5a4.1%204.1%200%200%201%204-4.4c1.2%200%202.3.7%202.7%201.6l-6.7%202.8Zm-8.2%207.4h3.3V31h-3.3v22.1Zm-5.4-13h-.1a5.2%205.2%200%200%200-4-1.7c-3.8%200-7.2%203.3-7.2%207.6s3.4%207.5%207.2%207.5c1.8%200%203.2-.8%204-1.7v1c0%203-1.5%204.5-4%204.5-2%200-3.2-1.5-3.8-2.7l-2.8%201.2c.8%202%203%204.5%206.6%204.5%204%200%207.2-2.3%207.2-7.9V39h-3.1v1.2ZM137%2050.6c-2.3%200-4.2-1.9-4.2-4.5s1.9-4.6%204.2-4.6%204%202%204%204.6-1.8%204.5-4%204.5ZM180.3%2031h-8v22.1h3.3v-8.3h4.7c3.6%200%207.2-2.7%207.2-7S184%2031%20180.3%2031Zm0%2010.7h-4.7V34h4.7c2.5%200%204%202%204%203.8s-1.5%203.8-4%203.8Zm20.5-3.2c-2.4%200-4.9%201-6%203.4l3%201.2c.6-1.2%201.8-1.6%203-1.6%201.7%200%203.5%201%203.5%202.9v.2c-.6-.4-1.9-.9-3.4-.9-3.2%200-6.4%201.8-6.4%205%200%203%202.6%204.9%205.5%204.9%202.2%200%203.4-1%204.2-2.2h.1v1.7h3.2v-8.5c0-3.9-3-6-6.7-6Zm-.4%2012.1c-1.1%200-2.6-.5-2.6-1.8%200-1.8%201.9-2.4%203.5-2.4%201.4%200%202.1.3%203%20.7a4%204%200%200%201-4%203.5ZM219%2039l-3.8%209.6-4-9.6h-3.6l6%2013.4-3.4%207.5h3.4l9.1-21H219Zm-29.7%2014h3.4V31h-3.3v22.1Z%22%20style%3D%22fill%3A%23fff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22m36.6%2034.4-18.9%2020a5%205%200%200%200%207.5%203.1h.1l21.2-12.3-10-10.8Z%22%20style%3D%22fill%3A%23ea4335%22%2F%3E%0A%20%20%3Cpath%20d%3D%22m55.7%2031-9.2-5.3-10.3%209.2%2010.3%2010.3%209.1-5.2a5%205%200%200%200%200-9Z%22%20style%3D%22fill%3A%23fbbc04%22%2F%3E%0A%20%20%3Cpath%20d%3D%22m17.7%2016.4-.1%201.4V53l.1%201.3L37.2%2035%2017.7%2016.4Z%22%20style%3D%22fill%3A%234285f4%22%2F%3E%0A%20%20%3Cpath%20d%3D%22m36.7%2035.4%209.8-9.7-21.2-12.3a5.1%205.1%200%200%200-7.6%203s19%2019%2019%2019Z%22%20style%3D%22fill%3A%2334a853%22%2F%3E%0A%3C%2Fsvg%3E">
+<a class="tour-text" href="/accessibility.html#overview">Read the app tour in words <span aria-hidden="true">→</span></a>
+<p class="availability"><strong>In development for iOS and Android.</strong> The app is not yet available to download.</p>
 </div>
-</div>
-</div>
-<div class=phone>
-<iframe loading="eager" sandbox="allow-scripts" title="Everyday Hero mobile app preview" src="demo.html">
+<div class="phone">
+<iframe loading="lazy" sandbox="allow-scripts" title="Everyday Hero mobile app preview" data-src="/demo.html">
 </iframe>
 </div>
 </div>
 </section>
-<section class="info wrap" id=about>
-<div class=kicker>Our story</div>
+<section class="info wrap" id="about">
+<div class="kicker">Our story</div>
 <h2>Sometimes it’s as simple as sitting down for coffee.</h2>
 <p>Everyday Hero began with a friend’s idea. Imagine waiting at the hospital while someone you love is ill. What if you could ask someone nearby to sit with you for a while?</p>
 <p>That’s the kind of help we want to make easier to ask for. One person might have the right tool, another might know how to use it, and a third might have time to spare. Everyone can offer something.</p>
-<h3 id=safety>Safety and privacy</h3>
+<h3 id="safety">Safety and privacy</h3>
 <p>The tour uses fictional examples. It cannot send a request for help or alert an emergency contact. If you’re in immediate danger, call your local emergency number.</p>
-<div class="policy-links"><a href="safety.html">Community safety →</a><a href="privacy.html">Privacy policy →</a></div>
-<div class="help-links"><a href="crisis.html">Crisis help <span aria-hidden="true">→</span></a><a href="child-protection.html">Child protection <span aria-hidden="true">→</span></a></div>
+<div class="policy-links"><a href="/safety.html">Community safety <span aria-hidden="true">→</span></a><a href="/privacy.html">Privacy policy <span aria-hidden="true">→</span></a></div>
+<div class="help-links"><a href="/crisis.html">Crisis help <span aria-hidden="true">→</span></a><a href="/child-protection.html">Child protection <span aria-hidden="true">→</span></a></div>
 </section>
-<section id="support" aria-labelledby="support-title" style="background:linear-gradient(115deg,#ffedcc,#fff4df 52%,#ffdfc8);text-align:center">
+<section id="support" aria-labelledby="support-title">
 <div class="wrap info">
-<img src="assets/emblem.png" width="78" alt="" style="display:block;margin:0 auto 16px">
+<img src="/assets/emblem.webp" width="78" height="65" decoding="async" loading="lazy" alt="">
 <div class="kicker">Community support</div>
 <h2 id="support-title">Help keep Everyday Hero free.</h2>
-<p style="max-width:590px;margin:20px auto 26px">Everyday Hero has no ads or subscriptions. Optional contributions help cover the cost of building and running the app. Asking for help and offering a hand are always free.</p>
-<p style="font-size:16px;max-width:540px;margin:0 auto 20px">Email inquiries only. We plan to treat completed contributions as final in most cases. <a style="text-decoration:underline;font-weight:bold;color:#783310" href="contributions.html">Read the contribution and refund policy</a>.</p>
+<p>Asking for help and volunteering will be free. Optional contributions to EATŪN Technologies would help cover:</p>
+<ul><li>App development and testing</li><li>Hosting and maintenance</li><li>Accessibility and safety improvements</li></ul>
+<p>We accept email inquiries only. EATŪN Technologies is a business, not a registered charity. We don’t issue charitable tax receipts. <a href="/contributions.html">Read the proposed contribution and refund policy</a>.</p>
 <a class="pill" href="mailto:contact@eatun.ca?subject=Everyday%20Hero%20contribution&amp;body=Hi%20EAT%C5%AAN%2C%0A%0AI%27d%20like%20to%20make%20a%20one-time%20contribution%20to%20Everyday%20Hero.%20How%20can%20I%20do%20that%3F">Ask about contributing <span class="arrow" aria-hidden="true">→</span></a>
-<p style="font-size:15px;margin:18px auto 0;max-width:470px">Email EATŪN Technologies at <strong>contact@eatun.ca</strong> for details. Please leave payment information out of your email.</p>
+<p>If your email app doesn’t open, copy <strong>contact@eatun.ca</strong> into your webmail. We’ll explain how contributions work before you decide. Please leave payment details out of your message.</p>
 </div>
 </section>
 <section id="contact" class="deep" aria-labelledby="contact-title">
 <div class="wrap info">
 <div class="kicker">Get in touch</div>
 <h2 id="contact-title">Contact Everyday Hero</h2>
-<p style="color:#e1e8ef">EATŪN Technologies handles support and general inquiries for Everyday Hero.</p>
-<div style="display:flex;flex-wrap:wrap;gap:24px 64px;margin-top:28px">
-<div><h3>App support</h3>
-<a href="mailto:support@eatun.ca" style="color:#ffca4b;text-decoration:underline;text-underline-offset:4px">support@eatun.ca</a></div>
-<div><h3>General information</h3>
-<a href="mailto:contact@eatun.ca" style="color:#ffca4b;text-decoration:underline;text-underline-offset:4px">contact@eatun.ca</a></div>
+<p>EATŪN Technologies is a sole proprietorship based in Nova Scotia, Canada. We’re developing the mobile app and welcome feedback on this preview.</p>
+<div class="contacts">
+<div><h3>Website and safety questions</h3>
+<a href="mailto:support@eatun.ca">support@eatun.ca</a></div>
+<div><h3>General, media and partnership inquiries</h3>
+<a href="mailto:contact@eatun.ca">contact@eatun.ca</a></div>
 </div>
-<p style="color:#c5d4e2;font-size:15px;margin-top:32px">Please use these addresses for non-urgent questions only. We can’t provide emergency assistance by email.</p>
+<p class="note">Please use these addresses for non-urgent questions only. We can’t provide emergency assistance by email.</p>
 </div>
 </section>
 </main>
 <footer>
-<div class=wrap>
-<a class=brand href="#home">Everyday Hero</a>
+<div class="wrap">
+<a class="brand" href="#home">Everyday Hero</a>
 <span>Dedicated to Hailey Alexander</span>
 <a href="#support">Community support</a>
-<a href="https://www.facebook.com/EverydayHeroAPP/" target="_blank" rel="noopener noreferrer">Find us on Facebook ↗</a>
+<a href="https://www.facebook.com/EverydayHeroAPP/" target="_blank" rel="noopener noreferrer">Find us on Facebook <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
 <div class="policy-links" role="navigation" aria-label="Policies and safety">
-<a href="safety.html">Safety</a>
-<a href="crisis.html">Crisis help</a>
-<a href="child-protection.html">Child protection</a>
-<a href="reporting.html">Report a concern</a>
-<a href="privacy.html">Privacy</a>
-<a href="terms.html">Terms</a>
-<a href="accessibility.html">Accessibility</a>
-<a href="policies.html"><strong>All policies</strong></a>
-<a href="#home">Back to top ↑</a>
+<a href="/safety.html">Safety</a>
+<a href="/crisis.html">Crisis help</a>
+<a href="/child-protection.html">Child protection</a>
+<a href="/reporting.html">Report a concern</a>
+<a href="/privacy.html">Privacy</a>
+<a href="/terms.html">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
+<a href="/policies.html"><strong>All policies</strong></a>
+<a href="#home">Back to top <span aria-hidden="true">↑</span></a>
 </div>
+<small>© 2026 EATŪN Technologies · Nova Scotia, Canada</small>
 </div>
 </footer>
-<script src="assets/site.js">
+<script src="/assets/site.js">
 </script>
 </body>
 </html>

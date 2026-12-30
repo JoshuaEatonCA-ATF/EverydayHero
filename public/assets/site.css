@@ -159,3 +159,8 @@ footer .policy-links{width:100%;border-top:1px solid #ffffff38;padding-top:20px;
 .directory a:hover{background:#ffe1a0;filter:none}
 footer .policy-links{column-gap:20px}
 @media(max-width:600px){footer .policy-links{grid-template-columns:1fr 1fr;column-gap:14px}}
+
+.urgent-note{padding:10px 5%;text-align:center;background:#fff0d5;color:#071e38;font-size:16px}
+.urgent-note a{color:#783310;text-decoration:underline;text-underline-offset:3px;font-weight:bold}
+.urgent-note a:last-child{display:inline-block;margin-inline:8px}
+.availability strong{color:#ffda83}

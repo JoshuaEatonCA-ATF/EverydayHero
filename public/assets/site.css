@@ -137,3 +137,16 @@ footer .policy-links{width:100%;border-top:1px solid #ffffff38;padding-top:20px;
 .urgent h2{color:#8f281b}
 .urgent p:last-child{margin-bottom:0}
 .reading .policy-links{margin-top:42px;border-top:1px solid #d6c5b0;padding-top:24px}
+
+.help-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.help-links a,.reading .help-links a{display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:26px;background:#ffe5af;color:#562910;font-weight:700;text-decoration:none}
+.help-links a:hover,.reading .help-links a:hover{text-decoration:underline}
+.reading ol{padding-left:24px}
+.policy h1{overflow-wrap:anywhere}
+@media(max-width:600px){
+ footer .policy-links{display:grid;gap:0}
+ footer .policy-links a{padding:11px 0}
+ .help-links a{width:100%;justify-content:space-between}
+ .policy .deep{padding:28px 0}
+ .reading{padding-top:26px}
+}

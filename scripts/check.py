@@ -86,6 +86,26 @@ for path, page in pages.items():
 for path in ["/safety.html", "/crisis.html"]:
     for link in ("tel:911", "tel:988", "sms:988"):
         check(link in pages[path].links, path, "missing " + link)
+for path, links in {
+    "/child-protection.html": ["tel:+18006686868", "sms:686868"],
+    "/crisis.html": ["tel:211", "sms:211"],
+}.items():
+    for link in links:
+        check(link in pages[path].links, path, "missing " + link)
+for path, page in pages.items():
+    if path != "/demo.html":
+        check("#primary-links" in page.links, path, "missing menu fallback")
+        head = page.text.partition("</head>")[0]
+        check(re.search(r'<script defer src="/assets/site\.js[^"]*"></script>', head),
+              path, "use deferred site script")
+
+config = json.loads((ROOT.parent / "vercel.json").read_text(encoding="utf-8"))
+aliases = [r for r in config["redirects"]
+           if {"type": "host", "value": "everydayhero.vercel.app"} in r.get("has", [])]
+for source in ["/", "/:path*"]:
+    check(any(r["source"] == source and r["destination"] == ORIGIN + source and
+              r.get("permanent") for r in aliases), "redirects", "missing alias " + source)
+
 for css in ROOT.glob("assets/*.css"):
     for ref in re.findall(r'url\(["\']?([^"\')]+)', css.read_text(encoding="utf-8")):
         check((css.parent / ref).is_file(), css.name, "missing " + ref)
@@ -94,6 +114,15 @@ for icon in json.loads((ROOT / "site.webmanifest").read_text(encoding="utf-8"))[
 sitemap = [e.text for e in ElementTree.parse(ROOT / "sitemap.xml").iterfind(".//{*}loc")]
 check(sorted(listed) == sorted(sitemap), "sitemap", "public URL mismatch")
 check(f"Sitemap: {ORIGIN}/sitemap.xml" in (ROOT / "robots.txt").read_text(), "robots", "sitemap")
+check((ROOT / "favicon.ico").is_file(), "favicon", "missing browser fallback")
+# Include assets linked by CSS, manifest, metadata and script-created elements.
+sources = "\n".join(p.text for p in pages.values()) + (ROOT / "site.webmanifest").read_text(encoding="utf-8")
+sources += "\n".join(p.read_text(encoding="utf-8") for p in (ROOT / "assets").iterdir()
+                     if p.suffix in {".css", ".js"})
+for asset in (ROOT / "assets").iterdir():
+    if asset.is_file() and asset.name != "OFL.txt":
+        pattern = r"(?:/assets/|\./)" + re.escape(asset.name) + r"(?![\w.-])"
+        check(re.search(pattern, sources), asset.name, "unreferenced public asset")
 if errors:
     raise SystemExit("\n".join(errors))
 print(f"Passed: {len(pages)} HTML files, {len(listed)} indexable pages, links, metadata and crisis contacts.")

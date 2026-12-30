@@ -30,7 +30,7 @@ nav{min-height:88px;flex-wrap:wrap;gap:8px}
 .hero h1 span{color:#ffca4b}
 .hero p{margin:24px 0 32px;max-width:min(44%,510px);font-size:clamp(18px,1.42vw,22px);color:#f0f4fa}
 .actions{gap:26px}
-.actions a+ a{font-size:16px;font-weight:700}
+.actions a+a{gap:5px;font-size:16px;font-weight:700}
 .arrow{font-size:21px;line-height:1}
 .kicker{font-size:12px;font-weight:bold;color:#964015;letter-spacing:.17em;text-transform:uppercase}
 .how{text-align:center;padding:72px 0 82px}
@@ -152,11 +152,12 @@ footer .policy-links{column-gap:20px}
 
 .urgent-note{padding:10px 5%;text-align:center;background:#fff0d5;color:#071e38;font-size:16px}
 .urgent-note a{color:#783310;text-decoration:underline;text-underline-offset:3px;font-weight:bold}
-.urgent-note a:last-child{display:inline-block;margin-inline:8px}
+.urgent-note a:last-child{margin-inline:8px;vertical-align:middle}
 .availability strong{color:#ffda83}
 
-/* Navigation is expanded until the disclosure is ready. */
-.links a,footer a,#contact a,.tour-text{display:inline-flex;align-items:center;min-height:32px}
+/* The drawer works with :target before the deferred script adds keyboard controls. */
+.links a,footer a,#contact a,.tour-text,.urgent-note a:last-child,.actions a+a{display:inline-flex;align-items:center;min-height:32px}
+.links .close-links{display:none}
 .links a,.brand{white-space:nowrap}
 .links{flex-wrap:wrap}
 .pill{border:2px solid transparent}
@@ -170,12 +171,17 @@ footer [aria-current],.links [aria-current]{text-decoration:underline;text-under
   nav{min-height:70px;padding-block:8px;position:relative}
   nav .brand{font-size:21px}
   nav .links{width:100%;gap:2px 18px;padding-bottom:12px}
-  .enhanced .menu{display:block;background:none;color:#fff6e5;font-size:26px;min-width:48px;min-height:48px}
-  .enhanced .links{display:none}
-  .enhanced .links.open{display:flex;position:absolute;top:100%;right:0;width:min(100%,355px);background:#08203c;border:1px solid #688399;border-radius:16px;box-shadow:0 12px 24px #0006;padding:12px 18px;flex-direction:column;flex-wrap:nowrap;max-height:calc(100dvh - 90px);overflow:auto;z-index:5}
-  .links.open a{width:100%;justify-content:center;flex-shrink:0}
-  .links a,footer a,#contact a,.tour-text{min-height:44px}
+  .menu{display:inline-flex;align-items:center;justify-content:center;padding:0;line-height:1;background:none;color:#fff6e5;font-size:26px;min-width:48px;min-height:48px}
+  nav .links{display:none}
+  nav:not(.enhanced) .links:target,nav .links.open{display:flex;position:absolute;top:100%;right:0;width:min(100%,355px);background:#08203c;border:1px solid #688399;border-radius:16px;box-shadow:0 12px 24px #0006;padding:12px 18px;flex-direction:column;flex-wrap:nowrap;max-height:calc(100dvh - 90px);overflow:auto;z-index:5}
+  nav:not(.enhanced) .links:target .close-links{display:inline-flex}
+  nav:not(.enhanced) .links:target a,.links.open a{width:100%;justify-content:center;flex-shrink:0}
+  .links a,footer a,#contact a,.tour-text,.urgent-note a:last-child,.actions a+a{min-height:44px}
   .urgent-note{font-size:15px}
+}
+@media(max-width:960px) and (scripting:none){
+  nav .menu{display:none}
+  nav .links{display:flex}
 }
 @media(max-width:360px){.brand{font-size:19px}.brand:before{width:34px}}
 .tour:not(.interactive){grid-template-columns:1fr}
@@ -208,3 +214,9 @@ footer small{width:100%}
 .switch select option{background-color:#173753;color:#fff}
 .tour-text,footer a:not(.brand){gap:5px}
 @media(forced-colors:active){.switch select{appearance:auto}}
+
+.progress{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:16px 0 32px;padding:0;color:#425167;font-size:16px}
+.progress li{border-top:2px solid #e2a945;padding-top:12px}
+.progress strong{display:block;color:#071e38;margin-bottom:4px}
+@media(max-width:650px){.progress{grid-template-columns:1fr;gap:12px}}
+.progress a{color:#833811;font-weight:bold;text-decoration:underline;text-underline-offset:3px}

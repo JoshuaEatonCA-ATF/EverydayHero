@@ -1,8 +1,14 @@
 'use strict';
 
-const menu = document.querySelector('.menu');
+const opener = document.querySelector('.menu');
 const links = document.querySelector('#primary-links');
-if (menu && links) {
+if (opener && links) {
+  // A fragment link already opens the drawer if JavaScript is late or blocked.
+  const menu = document.createElement('button');
+  menu.type = 'button';
+  menu.className = 'menu';
+  menu.setAttribute('aria-label', 'Menu');
+  menu.setAttribute('aria-controls', links.id);
   const narrow = matchMedia('(max-width: 960px)');
   function setOpen(open) {
     links.classList.toggle('open', open);
@@ -23,7 +29,12 @@ if (menu && links) {
   document.addEventListener('click', closeOutside);
   document.addEventListener('focusin', closeOutside);
   narrow.addEventListener('change', () => setOpen(false));
+  const restoreFocus = document.activeElement === opener;
+  const openedEarly = narrow.matches && links.matches(':target');
+  setOpen(openedEarly);
+  opener.replaceWith(menu);
   menu.closest('nav').classList.add('enhanced');
+  if (restoreFocus) menu.focus({ preventScroll: true });
 }
 
 const frame = document.querySelector('.phone iframe');

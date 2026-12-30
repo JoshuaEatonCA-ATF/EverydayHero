@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js?v=2"></script>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <title>Contributions and refunds | Everyday Hero</title>
 <meta name="description" content="Voluntary contributions help EATŪN Technologies build and run Everyday Hero. Asking for help and offering a hand are free.">
 <meta name="theme-color" content="#031831">
@@ -33,8 +34,9 @@
 <header id="home">
 <nav class="wrap" aria-label="Primary">
 <a class="brand" href="/#home">Everyday Hero</a>
-<button class="menu" type="button" aria-label="Menu" aria-controls="primary-links" aria-expanded="false">☰</button>
-<div class="links" id="primary-links">
+<a class="menu" href="#primary-links" aria-label="Open menu">☰</a>
+<div class="links" id="primary-links" tabindex="-1">
+<a class="close-links" href="#home">Close menu</a>
 <a href="/#how">How it works</a>
 <a href="/#about">About</a>
 <a href="/safety.html">Safety</a>
@@ -55,9 +57,10 @@
 <div class="wrap reading">
 <h2>Before you contribute</h2>
 <p>The website currently accepts <strong>email inquiries only</strong>. There is no checkout. Opening the link or sending an inquiry creates no obligation and authorizes no charge.</p>
-<p>EATŪN Technologies is a Nova Scotia sole proprietorship, not a registered charity. Contributions would go to EATŪN Technologies for development, testing and operating costs. They would not go to individual volunteers or people requesting help. Contributing gives no priority, ownership, subscription or guarantee of service. EATŪN does not issue charitable tax receipts for these contributions.</p>
+<p>EATŪN Technologies is a Nova Scotia sole proprietorship, not a registered charity. Contributions would go to EATŪN Technologies for development, testing and operating costs. They would not go to individual volunteers or people requesting help. A contribution offers no financial return, ownership, subscription, priority or guarantee of service. EATŪN does not issue charitable tax receipts for these contributions.</p>
 <h2>Proposed refund policy</h2>
-<p>Our proposed policy for one-time contributions is simple. <strong>Once you authorize a contribution and it is processed, it is generally final.</strong> We do not normally offer refunds for a change of mind. Please check the amount and currency before approving any payment.</p>
+<p>This website accepts inquiries only. The following terms describe our proposed approach to one-time contributions. Review the terms, amount and currency provided to you before authorizing any payment.</p>
+<p>Under this proposal, completed contributions would generally be final. A change of mind alone would normally fall outside the refund policy.</p>
 <h2>When to ask for a review</h2>
 <ul><li><strong>Duplicate payment or incorrect amount.</strong> If you were charged twice, entered the wrong amount or saw a different amount processed, contact us promptly. We’ll review what happened and whether a full or partial correction is appropriate.</li>
 <li><strong>Unrecognized or unauthorized payment.</strong> Contact your bank or payment provider immediately. Don’t wait for us to reply. If the transaction mentions Everyday Hero, please also let us know.</li>
@@ -66,7 +69,7 @@
 <p>Email <a href="mailto:contact@eatun.ca?subject=Everyday%20Hero%20contribution%20review">contact@eatun.ca</a> with the transaction date, amount, currency, reference number if available and a short explanation. Never send card numbers, bank details, passwords or verification codes.</p>
 <p>Where possible, approved refunds go back to the original payment method. Processing times depend on the provider. Nothing here limits rights under applicable law or your ability to dispute a charge with your payment provider.</p>
 <p><a href="/#support">Return to Community Support</a></p>
-<div class="policy-links"><a href="/policies.html">All policies <span aria-hidden="true">→</span></a><a href="/#contact">Contact EATŪN <span aria-hidden="true">→</span></a></div>
+<div class="policy-links"><a href="/policies.html">All policies <span aria-hidden="true">→</span></a><a href="/#contact">Contact EATŪN Technologies <span aria-hidden="true">→</span></a></div>
 </div>
 </main>
 <footer>
@@ -89,7 +92,5 @@
 <small>© 2026 EATŪN Technologies · Nova Scotia, Canada</small>
 </div>
 </footer>
-<script src="/assets/site.js">
-</script>
 </body>
 </html>

@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js?v=2"></script>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <title>Page not found | Everyday Hero</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Return to Everyday Hero or find crisis support, safety guidance and policies.">
@@ -18,8 +19,9 @@
 <header id="home">
 <nav class="wrap" aria-label="Primary">
 <a class="brand" href="/#home">Everyday Hero</a>
-<button class="menu" type="button" aria-label="Menu" aria-controls="primary-links" aria-expanded="false">☰</button>
-<div class="links" id="primary-links">
+<a class="menu" href="#primary-links" aria-label="Open menu">☰</a>
+<div class="links" id="primary-links" tabindex="-1">
+<a class="close-links" href="#home">Close menu</a>
 <a href="/#how">How it works</a>
 <a href="/#about">About</a>
 <a href="/safety.html">Safety</a>
@@ -60,7 +62,5 @@
 <small>© 2026 EATŪN Technologies · Nova Scotia, Canada</small>
 </div>
 </footer>
-<script src="/assets/site.js">
-</script>
 </body>
 </html>

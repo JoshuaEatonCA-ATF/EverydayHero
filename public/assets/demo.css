@@ -86,7 +86,8 @@ h3{margin:0 0 9px;font-size:14px;font-weight:600;color:#34485d}
 
 .wrap{width:100%;aspect-ratio:412/915;overflow:hidden;border-radius:30px;box-shadow:0 8px 24px #1029441c}
 
-section{transform-origin:0 0;padding:0}
+/* Match the 412 x 915 canvas scaled by draw() at every frame width. */
+section{width:412px;transform-origin:0 0;padding:0}
 
 .scroll{height:100%;overflow:auto;padding:46px 20px 40px;scrollbar-width:none;position:relative}
 
@@ -102,7 +103,7 @@ section:has(.sky) .scroll{background:transparent}
 
 .large{width:110px;height:110px}
 
-.splash{height:100%;background:var(--park) center/contain no-repeat,linear-gradient(#001635,#07316b,#0e2900);background-origin:content-box;padding:32px 0 24px}
+.splash{height:100%;background:#001635 var(--park) center/cover no-repeat}
 
 section:has(.splash) .status{background:none}
 
@@ -224,9 +225,13 @@ select,#mode,.tools button{background:#21354b;color:white;border-color:#48627b}
 body{background:transparent;padding:0}
 header,footer,.tools,h3{display:none!important}
 article{width:100%!important}
-.wrap{box-shadow:none}
+.wrap{box-shadow:none;border-radius:0}
 main{width:100%;display:block}
-section{border-radius:30px}
+section{border-radius:0;box-shadow:none}
+html,body{overflow:hidden}
+@media (min-aspect-ratio: 44/100) and (max-aspect-ratio: 46/100){
+  .wrap{height:100vh!important}
+}
 
 button:disabled{opacity:1;cursor:default}
 button[data-act=edit]{display:none}

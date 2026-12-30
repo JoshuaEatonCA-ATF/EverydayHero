@@ -117,3 +117,23 @@ summary{line-height:1.5}
 .switch select{flex-basis:100%}
 }
 
+
+.policy-links{display:flex;flex-wrap:wrap;gap:12px 26px}
+#about .policy-links a,.reading a{color:#833811;font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+footer .policy-links{width:100%;border-top:1px solid #ffffff38;padding-top:20px;color:#ffda83}
+.policy .wrap{max-width:760px}
+.policy .deep{padding:clamp(38px,6vw,76px) 0}
+.policy .kicker,.links [aria-current]{color:#ffca4b}
+.policy h1{font-size:clamp(38px,6vw,66px);line-height:1.06;letter-spacing:-.047em;margin:12px 0 18px}
+.policy .deep p{font-size:19px;color:#e1e8ef;max-width:630px}
+.policy time{color:#b9d2e5;font-size:15px}
+.reading{padding:48px 0 74px;line-height:1.7;overflow-wrap:anywhere;color:#30455c}
+.reading h2{margin:40px 0 12px;color:#071e38;font-size:clamp(24px,3vw,30px);letter-spacing:-.03em;line-height:1.2}
+.reading h2:first-child{margin-top:0}
+.reading p{margin:12px 0}
+.reading ul{padding-left:22px}
+.reading li+li{margin-top:8px}
+.urgent{border-left:5px solid #b93d27;border-radius:0 20px 20px 0;background:#ffe9dc;padding:clamp(18px,4vw,32px)}
+.urgent h2{color:#8f281b}
+.urgent p:last-child{margin-bottom:0}
+.reading .policy-links{margin-top:42px;border-top:1px solid #d6c5b0;padding-top:24px}

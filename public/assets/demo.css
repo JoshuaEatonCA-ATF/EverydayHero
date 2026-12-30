@@ -45,7 +45,7 @@ header,main,footer{max-width:860px;margin:auto}
 header{align-items:center;gap:14px;flex-wrap:wrap;padding:0 0 15px}
 header small{margin-top:4px;color:#516276}
 select,#mode{font:500 14px Roboto,Arial,sans-serif;color:#172637;background:white;border:1px solid #c6cfd9;padding:10px 12px;border-radius:12px}
-aside{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 main{display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
 [hidden]{display:none!important}
 article{width:412px;max-width:100%;min-width:0}
@@ -66,11 +66,11 @@ nav div,.action,.thread{cursor:pointer}
 :focus-visible{outline:3px solid #071e38;outline-offset:2px;box-shadow:0 0 0 6px #ffda83}
 footer{text-align:center;padding-top:18px;color:#506071;font-size:13px}
 @media(max-width:600px){header{justify-content:center;text-align:center}
-aside{justify-content:center}
+.controls{justify-content:center}
 body{padding-top:14px}
 }
 header{gap:10px}
-aside{justify-content:center}
+.controls{justify-content:center}
 select{cursor:pointer}
 .large{width:120px;height:100.5px}
 .phead{text-align:center;margin-bottom:12px}

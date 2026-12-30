@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preload" as="image" href="/assets/park-mobile.webp" media="(max-width:800px)" fetchpriority="high">
 <link rel="preload" as="image" href="/assets/park.webp" media="(width > 800px)" fetchpriority="high">
-<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js?v=2"></script>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <title>Everyday Hero | Free community help and peer support</title>
 <meta name="description" content="Explore Everyday Hero, a free app in development for neighbours to ask for practical help, offer their skills and find someone to talk to.">
 <meta name="theme-color" content="#031831">
@@ -24,7 +25,7 @@
 <meta name="twitter:title" content="Everyday Hero | Free community help and peer support">
 <meta name="twitter:description" content="Explore Everyday Hero, a free app in development for neighbours to ask for practical help, offer their skills and find someone to talk to.">
 <meta name="twitter:image" content="https://www.everydayhero.help/assets/og-card.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.everydayhero.help/#operator","name":"EATŪN Technologies","url":"https://www.eatun.tech/"},{"@type":"WebSite","@id":"https://www.everydayhero.help/#website","name":"Everyday Hero","url":"https://www.everydayhero.help/","inLanguage":"en-CA","publisher":{"@id":"https://www.everydayhero.help/#operator"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.everydayhero.help/#operator","name":"EATŪN Technologies","url":"https://www.eatun.tech/","email":"contact@eatun.ca"},{"@type":"WebSite","@id":"https://www.everydayhero.help/#website","name":"Everyday Hero","url":"https://www.everydayhero.help/","inLanguage":"en-CA","publisher":{"@id":"https://www.everydayhero.help/#operator"},"sameAs":"https://www.facebook.com/EverydayHeroAPP/","image":"https://www.everydayhero.help/assets/og-card.jpg","about":{"@type":"Project","name":"Everyday Hero","logo":"https://www.everydayhero.help/assets/icon-512.png"}}]}</script>
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -35,8 +36,9 @@
 <header id="home">
 <nav class="wrap" aria-label="Primary">
 <a class="brand" href="#home">Everyday Hero</a>
-<button class="menu" type="button" aria-label="Menu" aria-controls="primary-links" aria-expanded="false">☰</button>
-<div class="links" id="primary-links">
+<a class="menu" href="#primary-links" aria-label="Open menu">☰</a>
+<div class="links" id="primary-links" tabindex="-1">
+<a class="close-links" href="#home">Close menu</a>
 <a href="#how">How it works</a>
 <a href="#about">About</a>
 <a href="/safety.html">Safety</a>
@@ -126,6 +128,12 @@
 <h2>Sometimes it’s as simple as sitting down for coffee.</h2>
 <p>Everyday Hero began with a friend’s idea. Imagine waiting at the hospital while someone you love is ill. What if you could ask someone nearby to sit with you for a while?</p>
 <p>That’s the kind of help we want to make easier to ask for. One person might have the right tool, another might know how to use it, and a third might have time to spare. Everyone can offer something.</p>
+<h3>Where the project stands</h3>
+<ul class="progress">
+<li><strong>Available now</strong> Explore the interactive preview with fictional requests.</li>
+<li><strong>In development</strong> We’re working on the mobile app for iOS and Android.</li>
+<li><strong>Open for feedback</strong> <a href="#contact">Tell us</a> what would help you feel safer asking for a hand.</li>
+</ul>
 <h3 id="safety">Safety and privacy</h3>
 <p>The tour uses fictional examples. It cannot send a request for help or alert an emergency contact. If you’re in immediate danger, call your local emergency number.</p>
 <div class="policy-links"><a href="/safety.html">Community safety <span aria-hidden="true">→</span></a><a href="/privacy.html">Privacy policy <span aria-hidden="true">→</span></a></div>
@@ -138,7 +146,7 @@
 <h2 id="support-title">Help keep Everyday Hero free.</h2>
 <p>Asking for help and volunteering will be free. Optional contributions to EATŪN Technologies would help cover:</p>
 <ul><li>App development and testing</li><li>Hosting and maintenance</li><li>Accessibility and safety improvements</li></ul>
-<p>We accept email inquiries only. EATŪN Technologies is a business, not a registered charity. We don’t issue charitable tax receipts. <a href="/contributions.html">Read the proposed contribution and refund policy</a>.</p>
+<p>We accept email inquiries only. EATŪN Technologies is a business, not a registered charity. We don’t issue charitable tax receipts. <a href="/contributions.html">Learn how inquiries work and review the proposed refund terms</a>.</p>
 <a class="pill" href="mailto:contact@eatun.ca?subject=Everyday%20Hero%20contribution&amp;body=Hi%20EAT%C5%AAN%2C%0A%0AI%27d%20like%20to%20make%20a%20one-time%20contribution%20to%20Everyday%20Hero.%20How%20can%20I%20do%20that%3F">Ask about contributing <span class="arrow" aria-hidden="true">→</span></a>
 <p>If your email app doesn’t open, copy <strong>contact@eatun.ca</strong> into your webmail. We’ll explain how contributions work before you decide. Please leave payment details out of your message.</p>
 </div>
@@ -178,7 +186,5 @@
 <small>© 2026 EATŪN Technologies · Nova Scotia, Canada</small>
 </div>
 </footer>
-<script src="/assets/site.js">
-</script>
 </body>
 </html>

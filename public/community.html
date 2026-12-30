@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js?v=2"></script>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <title>Community guidelines | Everyday Hero</title>
 <meta name="description" content="Learn how to ask for help, offer support, respect boundaries and report concerns in the Everyday Hero community.">
 <meta name="theme-color" content="#031831">
@@ -33,8 +34,9 @@
 <header id="home">
 <nav class="wrap" aria-label="Primary">
 <a class="brand" href="/#home">Everyday Hero</a>
-<button class="menu" type="button" aria-label="Menu" aria-controls="primary-links" aria-expanded="false">☰</button>
-<div class="links" id="primary-links">
+<a class="menu" href="#primary-links" aria-label="Open menu">☰</a>
+<div class="links" id="primary-links" tabindex="-1">
+<a class="close-links" href="#home">Close menu</a>
 <a href="/#how">How it works</a>
 <a href="/#about">About</a>
 <a href="/safety.html">Safety</a>
@@ -65,7 +67,7 @@
 <p>If someone is in danger, <a href="/crisis.html">get urgent help</a>. On an external platform, use its block and report tools. For other concerns involving Everyday Hero, <a href="/safety.html#report">send a non-urgent report</a>. Describe what happened without reposting the harmful content.</p>
 <p>Where we manage a community space, we may remove harmful content or restrict participation. If you think a decision was mistaken, contact <a href="mailto:support@eatun.ca?subject=Community%20review">support@eatun.ca</a> with the date and context. The website preview has no live community feed or reporting queue.</p>
 <p><a href="/reporting.html">How reporting, moderation and appeals work</a></p>
-<div class="policy-links"><a href="/safety.html">Community safety <span aria-hidden="true">→</span></a><a href="/#contact">Contact EATŪN <span aria-hidden="true">→</span></a></div>
+<div class="policy-links"><a href="/safety.html">Community safety <span aria-hidden="true">→</span></a><a href="/#contact">Contact EATŪN Technologies <span aria-hidden="true">→</span></a></div>
 </div>
 </main>
 <footer>
@@ -88,7 +90,5 @@
 <small>© 2026 EATŪN Technologies · Nova Scotia, Canada</small>
 </div>
 </footer>
-<script src="/assets/site.js">
-</script>
 </body>
 </html>

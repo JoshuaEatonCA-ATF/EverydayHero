@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js?v=2"></script>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <title>Draft · Mobile app terms of service | Everyday Hero</title>
 <meta name="description" content="Draft for discussion while Everyday Hero is in development. The website preview has separate terms.">
 <meta name="robots" content="noindex">
@@ -19,8 +20,9 @@
 <header id="home">
 <nav class="wrap" aria-label="Primary">
 <a class="brand" href="/#home">Everyday Hero</a>
-<button class="menu" type="button" aria-label="Menu" aria-controls="primary-links" aria-expanded="false">☰</button>
-<div class="links" id="primary-links">
+<a class="menu" href="#primary-links" aria-label="Open menu">☰</a>
+<div class="links" id="primary-links" tabindex="-1">
+<a class="close-links" href="#home">Close menu</a>
 <a href="/#how">How it works</a>
 <a href="/#about">About</a>
 <a href="/safety.html">Safety</a>
@@ -51,7 +53,7 @@
 <p>A reminder may fail if a device is offline, out of power or unable to show notifications. Never rely on the app to dispatch help or notify another person. Use <a href="/crisis.html">emergency and crisis resources</a> directly.</p>
 <h2>Reports and leaving the service</h2>
 <p>Unsafe behaviour may result in content removal or restricted access. See <a href="/reporting.html">reporting and review</a> and <a href="/retention.html#delete">account deletion requests</a>. Nothing in these proposed terms limits rights protected by law. Questions can go to <a href="mailto:contact@eatun.ca">contact@eatun.ca</a>.</p>
-<div class="policy-links"><a href="/policies.html">All policies <span aria-hidden="true">→</span></a><a href="/#contact">Contact EATŪN <span aria-hidden="true">→</span></a></div>
+<div class="policy-links"><a href="/policies.html">All policies <span aria-hidden="true">→</span></a><a href="/#contact">Contact EATŪN Technologies <span aria-hidden="true">→</span></a></div>
 </div>
 </main>
 <footer>
@@ -74,7 +76,5 @@
 <small>© 2026 EATŪN Technologies · Nova Scotia, Canada</small>
 </div>
 </footer>
-<script src="/assets/site.js">
-</script>
 </body>
 </html>

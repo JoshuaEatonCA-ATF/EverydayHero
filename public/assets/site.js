@@ -37,6 +37,32 @@ if (opener && links) {
   if (restoreFocus) menu.focus({ preventScroll: true });
 }
 
+const shareButton = document.querySelector('#share-fundraiser');
+if (shareButton) {
+  const url = document.querySelector('.fund-actions a.donate').href;
+  const status = document.querySelector('#share-status');
+  const manualShare = 'Copy this link to share the fundraiser: ' + url;
+  if (navigator.share || navigator.clipboard?.writeText) {
+    if (!navigator.share) shareButton.querySelector('span').textContent = 'Copy fundraiser link';
+    shareButton.hidden = false;
+    shareButton.addEventListener('click', async () => {
+      status.textContent = '';
+      try {
+        if (navigator.share) {
+          await navigator.share({ title: 'Help build Everyday Hero, a free app for neighbours', url });
+        } else {
+          await navigator.clipboard.writeText(url);
+          status.textContent = 'Fundraiser link copied.';
+        }
+      } catch (error) {
+        if (error.name !== 'AbortError') status.textContent = manualShare;
+      }
+    });
+  } else {
+    status.textContent = manualShare;
+  }
+}
+
 const frame = document.querySelector('.phone iframe');
 const picker = document.querySelector('.switch select');
 const themes = [...document.querySelectorAll('.switch button')];

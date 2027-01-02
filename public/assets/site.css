@@ -19,6 +19,7 @@ nav{min-height:88px;flex-wrap:wrap;gap:8px}
 .brand{font-size:25px;font-weight:700;letter-spacing:-1px;gap:12px}
 .brand:before{content:'';background:url(./emblem.webp) center/contain no-repeat;width:53px;height:46px}
 .links{gap:34px;font-size:15px;font-weight:700}
+.links .fund-link{color:#ffda83}
 .links a:hover{color:#ffca4b}
 .pill{display:inline-flex;justify-content:center;align-items:center;gap:15px;padding:14px 24px;background:linear-gradient(120deg,#ffdd7c,#ffb339);color:#201601;border-radius:99px;font-size:16px;font-weight:700;box-shadow:inset 0 1px #ffffff91,0 5px 18px #0002}
 .links .pill{padding:10px 19px;font-size:15px}
@@ -28,8 +29,12 @@ nav{min-height:88px;flex-wrap:wrap;gap:8px}
 .hero .wrap{margin:auto}
 .hero h1{font-size:clamp(54px,5vw,85px);line-height:1.035;letter-spacing:-.058em;margin:0}
 .hero h1 span{color:#ffca4b}
-.hero p{margin:24px 0 32px;max-width:min(44%,510px);font-size:clamp(18px,1.42vw,22px);color:#f0f4fa}
-.actions{gap:26px}
+.hero p{margin:22px 0 0;max-width:min(44%,510px);font-size:clamp(18px,1.42vw,22px);color:#f0f4fa}
+.hero .appeal{margin:12px 0 26px;font-size:clamp(16px,1.23vw,19px);text-wrap:pretty}
+.appeal a{color:#ffda83;font-weight:bold;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.donate{gap:10px;padding-inline:21px}
+.donate svg{flex:none}
+.actions{gap:26px;flex-wrap:wrap}
 .actions a+a{gap:5px;font-size:16px;font-weight:700}
 .arrow{font-size:21px;line-height:1}
 .kicker{font-size:12px;font-weight:bold;color:#964015;letter-spacing:.17em;text-transform:uppercase}
@@ -76,9 +81,9 @@ footer{font-size:15px}
 .hero{display:block;position:relative;background:#031831;padding:34px 0 0}
 .hero:after{content:'';display:block;height:clamp(275px,72vw,440px);background:linear-gradient(#031831,transparent 29%),url(./park-mobile.webp) 73% center/cover;margin-top:-8px}
 .hero h1{font-size:clamp(38px,9.7vw,62px)}
-.hero p{font-size:17px;max-width:510px;margin:18px 0 23px}
-.actions{position:relative;z-index:1;flex-wrap:wrap;gap:19px}
-.actions .pill,.actions a+a{font-size:14px}
+.hero p{font-size:17px;max-width:510px;margin-top:16px}
+.hero .appeal{margin:10px 0 20px}
+.actions{position:relative;z-index:1;gap:8px 18px}
 .columns,.tour{grid-template-columns:1fr;gap:34px}
 .columns article+article{border:none}
 .how,.tour,.info{padding:52px 0}
@@ -103,7 +108,19 @@ footer .wrap{flex-direction:column;align-items:start}
 .switch select{max-width:100%}
 }
 
+@media(max-width:960px){
+  .actions .donate,.actions a+a{font-size:14px}
+  .actions .donate{gap:7px;padding-inline:14px}
+}
+@media(max-width:440px){
+.actions{flex-direction:column;align-items:stretch;text-align:center;gap:5px}
+.actions a+a{justify-content:center}
+.actions .donate{font-size:16px}
+}
 @media(max-width:380px){.hero h1{font-size:10vw}
+.hero{padding-top:22px}
+.hero p{font-size:16px;line-height:1.45;margin-top:12px}
+.hero .appeal{margin:8px 0 16px}
 .switch select{flex-basis:100%}
 }
 
@@ -186,11 +203,34 @@ footer [aria-current],.links [aria-current]{text-decoration:underline;text-under
 @media(max-width:360px){.brand{font-size:19px}.brand:before{width:34px}}
 .tour:not(.interactive){grid-template-columns:1fr}
 .tour:not(.interactive) :is(.phone,.switch,.instructions){display:none}
-#support{background:linear-gradient(115deg,#ffedcc,#fff4df 52%,#ffdfc8);text-align:center}
-#support img{display:block;margin:0 auto 16px}
-#support p{max-width:590px;margin:18px auto;font-size:16px}
-#support a:not(.pill){text-decoration:underline;font-weight:bold;color:#783310}
-#support ul{display:inline-block;text-align:left;margin:0 auto;padding-left:22px}
+#support{background:linear-gradient(115deg,#ffedcc,#fff4df 52%,#ffdfc8)}
+.fundraiser{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,94px);align-items:center;padding:clamp(52px,6vw,84px) 0}
+.fundraiser h2{text-wrap:balance}
+.fundraiser p{color:#30455c}
+.fund-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;margin:24px 0 18px}
+#share-fundraiser:not([hidden]){display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 0;color:#071e38;font-weight:bold;font-size:16px;background:transparent}
+#share-status{font-weight:bold;font-size:16px;overflow-wrap:anywhere}
+#share-status:empty{margin:0}
+.fundraiser .organizer{font-size:15px;margin-bottom:0}
+.budget{background:#fffbf3;border:1px solid #edd2a5;border-radius:24px;padding:clamp(20px,2.7vw,36px);scroll-margin-top:24px}
+.budget h3{display:flex;align-items:center;gap:14px;margin:0;line-height:1.15}
+.budget dl{font-size:16px;line-height:1.35}
+.budget dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #ebdfcd}
+.budget dd{margin:0;font-weight:bold;font-variant-numeric:tabular-nums;white-space:nowrap}
+.budget dl .total{font-size:20px;color:#071e38;font-weight:bold;border:none;padding:16px 0 0}
+.budget a{color:#783310;text-decoration:underline;text-underline-offset:4px;font-size:16px;font-weight:bold}
+.reading a.donate{color:#201601;text-decoration:none;margin:6px 0}
+.reading a.donate:hover{text-decoration:underline}
+@media(max-width:960px){
+  .fundraiser{grid-template-columns:1fr;max-width:620px;gap:30px}
+}
+@media(max-width:540px){
+  .fund-actions{flex-direction:column;align-items:stretch;margin:20px 0 8px}
+  #share-fundraiser{justify-content:center}
+  .donate{padding-inline:14px;gap:7px;font-size:15px}
+  .budget dl,.budget a{font-size:15px}
+  .budget dl .total{font-size:18px}
+}
 #contact p{color:#e1e8ef}
 #contact .contacts{display:flex;flex-wrap:wrap;gap:12px 64px}
 #contact a{color:#ffda83;text-decoration:underline;text-underline-offset:4px}

@@ -23,6 +23,7 @@ class Page(HTMLParser):
         self.url = ORIGIN + ("/" if path == "/index.html" else path)
         self.ids = set()
         self.links = []
+        self.donations = []
         self.canonicals = []
         self.metadata = {}
         self.text = (ROOT / path[1:]).read_text(encoding="utf-8")
@@ -40,6 +41,10 @@ class Page(HTMLParser):
             self.ids.add(a["id"])
         if tag == "meta":
             self.metadata[a.get("name", a.get("property"))] = a.get("content", "")
+        if tag == "a" and "donate" in a.get("class", "").split():
+            self.donations.append(a.get("href"))
+            check(a.get("target") == "_blank" and "noopener" in a.get("rel", "").split(),
+                  self.path, "check fundraiser link tab handling")
         if a.get("rel") == "canonical":
             self.canonicals.append(a.get("href"))
         for key in ("href", "src", "data-src"):
@@ -83,6 +88,11 @@ for path, page in pages.items():
         if target.fragment:
             check(dest in pages and target.fragment in pages[dest].ids, path, "bad anchor " + link)
     check("oai_link_source" not in page.text, path, "link annotation")
+campaign = "https://gofund.me/aff71324c"
+for path, count in [("/index.html", 2), ("/contributions.html", 1)]:
+    check(pages[path].donations == [campaign] * count, path, "missing or incorrect GoFundMe link")
+check(campaign in pages["/index.html"].text.partition('<div class="hero">')[2].partition("</div>")[0],
+      "/index.html", "fundraiser missing from hero")
 for path in ["/safety.html", "/crisis.html"]:
     for link in ("tel:911", "tel:988", "sms:988"):
         check(link in pages[path].links, path, "missing " + link)
